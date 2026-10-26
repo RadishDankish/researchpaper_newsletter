@@ -440,6 +440,13 @@
       "title": "Encoder-Free Multimodal LLMs Learn Implicit Encoders",
       "domain": "Large Language Models",
       "sent_at": "2026-10-25T07:57:22.542850+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "2610.32492v1",
+      "title": "Accordion: Elastic-Depth Inference via Fixed-Prefix Layer Looping",
+      "domain": "Large Language Models",
+      "sent_at": "2026-10-26T08:19:24.993477+00:00"
     }
   ]
 }
