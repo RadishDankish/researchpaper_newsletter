@@ -496,6 +496,13 @@
       "title": "Multimodal In-Context Learning with Explicit Rule Induction",
       "domain": "Large Language Models",
       "sent_at": "2026-11-02T10:20:58.977313+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "2611.03050v1",
+      "title": "Zero-Shot Voice Cloning for Synthetic Data Augmentation in Children's ASR",
+      "domain": "Speech and Audio",
+      "sent_at": "2026-11-03T10:20:09.781045+00:00"
     }
   ]
 }
