@@ -510,6 +510,13 @@
       "title": "Pixel-space video generation with U-JiT",
       "domain": "Generative Images and Video",
       "sent_at": "2026-11-04T10:13:39.915268+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "2611.06796v1",
+      "title": "VA-TDM: A Unified View for Improving Few-Step Diffusion Models by Velocity Adversarial Distillation",
+      "domain": "Generative Images and Video",
+      "sent_at": "2026-11-05T10:06:27.693219+00:00"
     }
   ]
 }
