@@ -517,6 +517,13 @@
       "title": "VA-TDM: A Unified View for Improving Few-Step Diffusion Models by Velocity Adversarial Distillation",
       "domain": "Generative Images and Video",
       "sent_at": "2026-11-05T10:06:27.693219+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3770855.3818831",
+      "title": "ClinicalBench: Can LLMs Beat Traditional ML Models in Clinical Prediction?",
+      "domain": "Large Language Models",
+      "sent_at": "2026-11-06T10:11:59.998987+00:00"
     }
   ]
 }
