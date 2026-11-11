@@ -552,6 +552,13 @@
       "title": "Large Language Models as a Universal Searcher for Open-World Automated Machine Learning",
       "domain": "Large Language Models",
       "sent_at": "2026-11-10T10:38:54.962475+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "2609.24170",
+      "title": "An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond",
+      "domain": "Large Language Models",
+      "sent_at": "2026-11-11T10:06:56.212727+00:00"
     }
   ]
 }
