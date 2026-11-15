@@ -580,6 +580,13 @@
       "title": "Pandemonium: Longform Target-Speaker Speech Recognition with Cross-Speaker Interactions",
       "domain": "Speech and Audio",
       "sent_at": "2026-11-14T09:39:55.519753+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "2611.10544v1",
+      "title": "Compact Quantum Channel Attention for Static ASL Recognition: A Controlled Study with Parameter-Matched Baselines",
+      "domain": "Quantum Computing",
+      "sent_at": "2026-11-15T10:12:59.590102+00:00"
     }
   ]
 }
