@@ -587,6 +587,13 @@
       "title": "Compact Quantum Channel Attention for Static ASL Recognition: A Controlled Study with Parameter-Matched Baselines",
       "domain": "Quantum Computing",
       "sent_at": "2026-11-15T10:12:59.590102+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "2609.07398",
+      "title": "OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining",
+      "domain": "Robotics",
+      "sent_at": "2026-11-16T10:25:33.654897+00:00"
     }
   ]
 }
