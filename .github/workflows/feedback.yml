@@ -1,0 +1,56 @@
+name: Ingest feedback
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: research-digest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    if: startsWith(github.event.issue.title, '[feedback]')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Record vote
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: python -m src.feedback ingest-issue
+
+      - name: Commit feedback data
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git config user.name "digest-bot"
+          git config user.email "actions@github.com"
+          if [ -f data/feedback.json ]; then git add data/feedback.json; fi
+          if [ -f data/feedback_weights.json ]; then git add data/feedback_weights.json; fi
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: record digest feedback [skip ci]"
+          git pull --rebase --autostash origin "${DEFAULT_BRANCH}"
+          git push
+
+      - name: Close issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: gh issue close "$ISSUE_NUMBER" -c "Thanks — feedback recorded."

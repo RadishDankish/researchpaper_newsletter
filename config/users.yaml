@@ -1,123 +1,747 @@
+# Generated from complete_research_domain_master_list.md (Parts I, IV).
+# Regenerate with tools/build_config.py.
+#
+# `weight` is the monitoring weight from Part IV, normalised at runtime.
+# A domain is chosen by largest deficit against its target share, so the
+# long-run split follows these numbers without a fixed cycle.
+
 users:
   - name: Danish
     email: danishansari27032005@gmail.com
+    # Passed to the LLM so the build-this section is aimed at applied work.
+    focus: >
+      Undergraduate CS student. Builds applied systems rather than theory:
+      datasets, benchmarks, evaluations, and applications of existing methods
+      to new problems.
     domains:
-      - name: Large Language Models
-        query: "large language models"
-        sources: [arxiv, huggingface]
-        categories:
-          - cs.CL
-          - cs.AI
+      - name: 'LLM Evaluation and Reliability'
+        weight: 20
+        queries:
+          - 'large language model evaluation'
+          - 'benchmark contamination'
+          - 'llm reasoning evaluation'
+        venues:
+          - neurips
+          - icml
+          - iclr
+          - colm
+          - tmlr
+          - aaai
+          - ijcai
+          - aistats
+          - uai
+          - acl
+          - emnlp
+          - naacl
+          - eacl
+          - coling
+          - conll
+          - findings_acl
+          - findings_naacl
+          - findings_emnlp
+          - tacl
+          - computational_linguistics
+          - jair
+          - blackboxnlp
         keywords:
-          - transformer
-          - LLM
-          - reasoning
-          - fine-tuning
-      - name: Computer Vision
-        query: "computer vision"
-        sources: [arxiv, huggingface]
-        categories:
-          - cs.CV
+          - 'benchmark'
+          - 'evaluation'
+          - 'contamination'
+          - 'reasoning'
+          - 'calibration'
+          - 'uncertainty'
+          - 'hallucination'
+          - 'factuality'
+          - 'robustness'
+          - 'generalization'
+          - 'out-of-distribution'
+          - 'llm-as-a-judge'
+          - 'long-context'
+          - 'multilingual'
+
+      - name: 'RAG and Retrieval'
+        weight: 18
+        queries:
+          - 'retrieval augmented generation'
+          - 'dense retrieval'
+          - 'information retrieval evaluation'
+        venues:
+          - sigir
+          - wsdm
+          - cikm
+          - kdd
+          - www
+          - ecir
+          - acl
+          - emnlp
+          - naacl
+          - neurips
+          - iclr
+          - aaai
+          - ijcai
+          - tois
+          - ipm
         keywords:
-          - image segmentation
-          - object detection
-          - vision transformer
-      - name: Reinforcement Learning
-        query: "reinforcement learning"
-        sources: [arxiv, huggingface]
-        categories:
-          - cs.LG
-          - cs.AI
+          - 'retrieval'
+          - 'rag'
+          - 'reranking'
+          - 'embedding'
+          - 'index'
+          - 'query'
+          - 'multi-hop'
+          - 'citation'
+          - 'attribution'
+          - 'grounding'
+          - 'knowledge base'
+          - 'document'
+
+      - name: 'Agents and Tool Use'
+        weight: 18
+        queries:
+          - 'language model agent'
+          - 'tool use'
+          - 'agent planning'
+        venues:
+          - neurips
+          - icml
+          - iclr
+          - aaai
+          - ijcai
+          - aamas
+          - acl
+          - emnlp
+          - icaps
+          - corl
+          - rss
+          - icra
+          - iros
         keywords:
-          - RLHF
-          - policy gradient
-          - reward model
-          - PPO
-          - DPO
-      - name: Robotics
-        query: "robot learning"
-        sources: [arxiv, huggingface]
-        categories:
-          - cs.RO
+          - 'agent'
+          - 'tool use'
+          - 'tool calling'
+          - 'planning'
+          - 'multi-agent'
+          - 'function calling'
+          - 'browser'
+          - 'computer use'
+          - 'self-correction'
+          - 'memory'
+          - 'orchestration'
+          - 'workflow'
+
+      - name: 'Data-Centric AI'
+        weight: 15
+        queries:
+          - 'data quality machine learning'
+          - 'label noise'
+          - 'dataset curation'
+        venues:
+          - ecml_pkdd
+          - neurips
+          - icml
+          - iclr
+          - kdd
+          - aaai
+          - ijcai
+          - icdm
+          - sdm
+          - aistats
+          - tkde
+          - tkdd
+          - dmkd
+          - jmlr
+          - icde
+          - sigmod
+          - vldb
+          - scientific_data
         keywords:
-          - manipulation
-          - humanoid
-          - sim-to-real
-          - imitation learning
-      - name: AI Safety and Alignment
-        query: "AI safety alignment"
-        sources: [arxiv, huggingface]
-        categories:
-          - cs.AI
-          - cs.LG
-          - cs.CL
+          - 'label noise'
+          - 'annotation'
+          - 'data selection'
+          - 'deduplication'
+          - 'data quality'
+          - 'synthetic data'
+          - 'active learning'
+          - 'curriculum'
+          - 'long-tail'
+          - 'imbalance'
+          - 'distribution shift'
+          - 'contamination'
+          - 'provenance'
+
+      - name: 'Efficient Inference and ML Systems'
+        weight: 12
+        queries:
+          - 'efficient inference'
+          - 'quantization'
+          - 'model compression'
+        venues:
+          - mlsys
+          - neurips
+          - icml
+          - iclr
+          - osdi
+          - sosp
+          - eurosys
+          - atc
+          - asplos
+          - isca
+          - hpca
         keywords:
-          - jailbreak
-          - red teaming
-          - interpretability
-          - hallucination
-          - guardrail
-      - name: NLP and Generation
-        query: "language model"
-        sources: [arxiv, huggingface]
-        categories:
-          - cs.CL
+          - 'quantization'
+          - 'pruning'
+          - 'distillation'
+          - 'speculative decoding'
+          - 'kv cache'
+          - 'attention efficiency'
+          - 'mixture of experts'
+          - 'routing'
+          - 'batching'
+          - 'serving'
+          - 'on-device'
+          - 'latency'
+          - 'throughput'
+          - 'memory'
+
+      - name: 'Multimodal and Document AI'
+        weight: 12
+        queries:
+          - 'multimodal large language model'
+          - 'document understanding'
+          - 'vision language'
+        venues:
+          - cvpr
+          - iccv
+          - eccv
+          - wacv
+          - tpami
+          - ijcv
+          - acl
+          - emnlp
+          - neurips
+          - iclr
+          - acmmm
+          - icdar
+          - interspeech
+          - icassp
         keywords:
-          - retrieval augmented
-          - RAG
-          - tokenizer
-          - long context
-          - summarization
-      - name: Generative Images and Video
-        query: "diffusion model"
-        sources: [arxiv, huggingface]
-        categories:
-          - cs.CV
-          - eess.IV
+          - 'multimodal'
+          - 'vision-language'
+          - 'document'
+          - 'ocr'
+          - 'layout'
+          - 'table'
+          - 'chart'
+          - 'diagram'
+          - 'video understanding'
+          - 'visual question answering'
+          - 'grounding'
+          - 'alignment'
+          - 'modality'
+
+      - name: 'Medical AI and Healthcare'
+        weight: 15
+        queries:
+          - 'medical image analysis'
+          - 'clinical machine learning'
+          - 'healthcare ai'
+        venues:
+          - miccai
+          - midl
+          - chil
+          - isbi
+          - ieee_bhi
+          - media
+          - tmi
+          - npj_digital_medicine
+          - neurips
+          - icml
+          - iclr
+          - scientific_data
         keywords:
-          - diffusion
-          - GAN
-          - video generation
-          - text-to-image
-          - flow matching
-      - name: Speech and Audio
-        query: "speech recognition"
-        sources: [arxiv, huggingface]
-        categories:
-          - eess.AS
-          - cs.SD
+          - 'medical imaging'
+          - 'clinical'
+          - 'patient'
+          - 'diagnosis'
+          - 'segmentation'
+          - 'radiology'
+          - 'pathology'
+          - 'retinal'
+          - 'fundus'
+          - 'eeg'
+          - 'ecg'
+          - 'electronic health record'
+          - 'prognosis'
+          - 'calibration'
+          - 'federated'
+          - 'hospital'
+
+      - name: 'Bioinformatics and Computational Biology'
+        weight: 17
+        queries:
+          - 'computational biology'
+          - 'genomics'
+          - 'single-cell analysis'
+        venues:
+          - recomb
+          - psb
+          - bibm
+          - acm_bcb
+          - mlcb
+          - bioinformatics
+          - plos_comp_bio
+          - bib
+          - neurips
+          - icml
+          - iclr
         keywords:
-          - ASR
-          - TTS
-          - Whisper
-          - speaker
-          - audio language model
-      - name: Quantum Computing
-        query: "quantum machine learning"
-        sources: [arxiv, huggingface]
-        categories:
-          - quant-ph
-          - cs.CC
+          - 'genomics'
+          - 'transcriptomics'
+          - 'single-cell'
+          - 'rna-seq'
+          - 'variant'
+          - 'epigenomics'
+          - 'protein'
+          - 'gene expression'
+          - 'multi-omics'
+          - 'microbiome'
+          - 'sequence model'
+          - 'batch correction'
+
+      - name: 'Drug Discovery and Molecular ML'
+        weight: 10
+        queries:
+          - 'molecular property prediction'
+          - 'drug discovery'
+          - 'protein ligand'
+        venues:
+          - recomb
+          - psb
+          - bibm
+          - acm_bcb
+          - jcim
+          - neurips
+          - icml
+          - iclr
         keywords:
-          - qubit
-          - variational circuit
-          - error correction
-          - quantum advantage
-      - name: Health and Biology
-        query: "computational biology"
-        sources: [arxiv, biorxiv]
-        categories:
-          - q-bio.QC
-          - q-bio.BM
-          - cs.LG
+          - 'molecule'
+          - 'molecular'
+          - 'drug'
+          - 'ligand'
+          - 'binding affinity'
+          - 'admet'
+          - 'toxicity'
+          - 'scaffold'
+          - 'retrosynthesis'
+          - 'docking'
+          - 'virtual screening'
+          - 'materials'
+
+      - name: 'Neuroscience and Neural Data'
+        weight: 12
+        queries:
+          - 'neural decoding'
+          - 'computational neuroscience'
+          - 'eeg decoding'
+        venues:
+          - neurips
+          - icml
+          - iclr
+          - miccai
+          - isbi
+          - j_comput_neurosci
+          - neural_computation
         keywords:
-          - protein folding
-          - AlphaFold
-          - drug discovery
-          - genomic
-          - single-cell
-          - gene expression
-          - cancer
-          - clinical
-          - neural
-          - brain
+          - 'neural encoding'
+          - 'decoding'
+          - 'spike'
+          - 'neural population'
+          - 'brain-computer interface'
+          - 'eeg'
+          - 'meg'
+          - 'fmri'
+          - 'connectome'
+          - 'neuroscience'
+          - 'spiking'
+
+      - name: 'Scientific ML and Dynamical Systems'
+        weight: 17
+        queries:
+          - 'physics informed neural network'
+          - 'neural operator'
+          - 'dynamical system learning'
+        venues:
+          - l4dc
+          - neurips
+          - icml
+          - iclr
+          - aistats
+          - uai
+          - siam_sisc
+          - jcp
+        keywords:
+          - 'dynamical system'
+          - 'system identification'
+          - 'ode'
+          - 'pde'
+          - 'physics-informed'
+          - 'neural operator'
+          - 'surrogate'
+          - 'inverse problem'
+          - 'data assimilation'
+          - 'simulation'
+          - 'conservation'
+          - 'uncertainty quantification'
+
+      - name: 'Time Series and Forecasting'
+        weight: 12
+        queries:
+          - 'time series forecasting'
+          - 'anomaly detection time series'
+          - 'tabular data'
+        venues:
+          - kdd
+          - icdm
+          - sdm
+          - aistats
+          - neurips
+          - icml
+          - iclr
+          - t_signal_processing
+          - tnnls
+          - jmlr
+          - pattern_recognition
+          - neural_networks
+          - tkde
+        keywords:
+          - 'time series'
+          - 'forecasting'
+          - 'temporal'
+          - 'anomaly detection'
+          - 'change point'
+          - 'irregular sampling'
+          - 'imputation'
+          - 'spatiotemporal'
+          - 'tabular'
+          - 'seasonal'
+          - 'autoregressive'
+          - 'regime'
+
+      - name: 'Remote Sensing and Geospatial AI'
+        weight: 7
+        queries:
+          - 'remote sensing'
+          - 'satellite imagery'
+          - 'land cover classification'
+        venues:
+          - igarss
+          - sigspatial
+          - cvpr
+          - iccv
+          - eccv
+          - kdd
+          - tgrs
+          - isprs_j
+        keywords:
+          - 'remote sensing'
+          - 'satellite'
+          - 'aerial'
+          - 'land cover'
+          - 'crop'
+          - 'hyperspectral'
+          - 'multispectral'
+          - 'geospatial'
+          - 'change detection'
+          - 'deforestation'
+          - 'flood'
+          - 'wildfire'
+          - 'gis'
+
+      - name: 'Climate and Environmental ML'
+        weight: 5
+        queries:
+          - 'climate machine learning'
+          - 'weather forecasting'
+          - 'environmental modeling'
+        venues:
+          - igarss
+          - neurips
+          - icml
+        keywords:
+          - 'climate'
+          - 'weather'
+          - 'precipitation'
+          - 'nowcasting'
+          - 'downscaling'
+          - 'air quality'
+          - 'hydrology'
+          - 'ocean'
+          - 'ecosystem'
+          - 'renewable energy'
+          - 'earth system'
+
+      - name: 'Industrial AI and Engineering'
+        weight: 5
+        queries:
+          - 'predictive maintenance'
+          - 'industrial anomaly detection'
+          - 'fault detection'
+        venues:
+          - kdd
+          - icdm
+          - icra
+          - iros
+          - neurips
+          - icml
+          - tnnls
+        keywords:
+          - 'predictive maintenance'
+          - 'fault detection'
+          - 'remaining useful life'
+          - 'industrial'
+          - 'inspection'
+          - 'sensor'
+          - 'manufacturing'
+          - 'digital twin'
+          - 'structural health'
+          - 'nondestructive'
+          - 'semiconductor'
+
+      - name: 'Graph ML and Network Science'
+        weight: 4
+        queries:
+          - 'graph neural network'
+          - 'graph representation learning'
+          - 'knowledge graph'
+        venues:
+          - neurips
+          - icml
+          - iclr
+          - kdd
+          - www
+          - wsdm
+          - sdm
+          - icdm
+          - jmlr
+        keywords:
+          - 'graph neural'
+          - 'gnn'
+          - 'node classification'
+          - 'link prediction'
+          - 'heterogeneous graph'
+          - 'temporal graph'
+          - 'graph transformer'
+          - 'graph generation'
+          - 'knowledge graph'
+          - 'graph anomaly'
+
+      - name: 'Recommender Systems'
+        weight: 3
+        queries:
+          - 'recommender system'
+          - 'collaborative filtering'
+          - 'sequential recommendation'
+        venues:
+          - recsys
+          - sigir
+          - wsdm
+          - kdd
+          - www
+          - cikm
+          - ecir
+        keywords:
+          - 'recommendation'
+          - 'recommender'
+          - 'collaborative filtering'
+          - 'cold-start'
+          - 'ranking'
+          - 'personalization'
+          - 'popularity bias'
+          - 'sequential recommendation'
+          - 'user modeling'
+
+      - name: 'Speech and Audio ML'
+        weight: 3
+        queries:
+          - 'speech recognition'
+          - 'speech synthesis'
+          - 'audio language model'
+        venues:
+          - interspeech
+          - icassp
+          - ismir
+          - acmmm
+          - t_signal_processing
+        keywords:
+          - 'speech'
+          - 'asr'
+          - 'tts'
+          - 'speaker'
+          - 'diarization'
+          - 'audio'
+          - 'acoustic'
+          - 'music'
+          - 'source separation'
+          - 'paralinguistic'
+          - 'whisper'
+          - 'enhancement'
+
+      - name: 'Robotics and Embodied AI'
+        weight: 3
+        queries:
+          - 'robot learning'
+          - 'manipulation'
+          - 'embodied ai'
+        venues:
+          - icra
+          - iros
+          - rss
+          - corl
+          - aamas
+          - icaps
+        keywords:
+          - 'robot'
+          - 'manipulation'
+          - 'grasping'
+          - 'navigation'
+          - 'planning'
+          - 'imitation learning'
+          - 'sim-to-real'
+          - 'embodied'
+          - 'autonomous'
+          - 'vision-language-action'
+
+      - name: 'Software Engineering AI'
+        weight: 3
+        queries:
+          - 'code generation'
+          - 'program repair'
+          - 'software engineering agent'
+        venues:
+          - icse
+          - ase
+          - issta
+          - msr
+          - tse
+          - tosem
+        keywords:
+          - 'code generation'
+          - 'code completion'
+          - 'program repair'
+          - 'bug'
+          - 'test generation'
+          - 'code review'
+          - 'vulnerability detection'
+          - 'repository'
+          - 'agent'
+          - 'static analysis'
+          - 'verification'
+
+      - name: 'AI Security and Trustworthy AI'
+        weight: 4
+        queries:
+          - 'adversarial machine learning'
+          - 'prompt injection'
+          - 'privacy machine learning'
+        venues:
+          - ieee_sp
+          - usenix_security
+          - ccs
+          - ndss
+          - satml
+          - pets
+          - aies
+          - neurips
+          - icml
+          - iclr
+        keywords:
+          - 'adversarial'
+          - 'poisoning'
+          - 'backdoor'
+          - 'model extraction'
+          - 'membership inference'
+          - 'differential privacy'
+          - 'federated'
+          - 'prompt injection'
+          - 'fairness'
+          - 'bias'
+          - 'explainability'
+          - 'watermark'
+          - 'provenance'
+
+      - name: 'Human-AI Interaction'
+        weight: 2
+        queries:
+          - 'human-ai collaboration'
+          - 'trust in ai'
+          - 'human evaluation of ai'
+        venues:
+          - chi
+          - cscw
+          - iui
+          - aies
+        keywords:
+          - 'human-ai'
+          - 'human-agent'
+          - 'trust'
+          - 'reliance'
+          - 'explanation'
+          - 'decision support'
+          - 'human evaluation'
+          - 'interactive'
+          - 'user study'
+          - 'oversight'
+          - 'delegation'
+
+      - name: 'Financial and Decision ML'
+        weight: 2
+        queries:
+          - 'financial machine learning'
+          - 'risk prediction'
+          - 'causal inference'
+        venues:
+          - icaif
+          - kdd
+          - wsdm
+          - neurips
+          - icml
+          - aistats
+        keywords:
+          - 'financial'
+          - 'market'
+          - 'risk'
+          - 'fraud'
+          - 'credit'
+          - 'portfolio'
+          - 'causal inference'
+          - 'treatment effect'
+          - 'decision'
+          - 'backtesting'
+          - 'econometrics'
+
+      - name: 'AI for Education and Science'
+        weight: 2
+        queries:
+          - 'intelligent tutoring system'
+          - 'automated assessment'
+          - 'ai for science'
+        venues:
+          - aied
+          - lak
+          - aaai
+          - ijcai
+          - neurips
+          - icml
+        keywords:
+          - 'education'
+          - 'tutoring'
+          - 'assessment'
+          - 'feedback'
+          - 'learning analytics'
+          - 'student'
+          - 'theorem proving'
+          - 'formal reasoning'
+          - 'astronomy'
+          - 'chemistry'
+          - 'ecology'
+          - 'archaeology'

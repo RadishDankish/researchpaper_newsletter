@@ -1,4 +1,7 @@
 .env
 dry_run_*.html
+data/preview_*.html
+data/last_run.txt
+data/openreview_cache/
 __pycache__/
 *.pyc

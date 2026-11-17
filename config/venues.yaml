@@ -1,0 +1,756 @@
+# Curated venue allowlist for the research-scanning bot
+# Scope: venues selected for useful, reasonably credible literature discovery across
+# LLM evaluation, RAG/IR, agents, data-centric AI, efficient inference, multimodal AI,
+# medical AI, bioinformatics, neuroscience, scientific ML, time series, geospatial AI,
+# software engineering AI, security, HCI, and selected adjacent fields.
+#
+# Selection policy:
+#   - Tier 1: flagship or especially central venue for its research community.
+#   - Tier 2: strong, reputable specialist venue or journal worth monitoring.
+#   - Tier 3: selected specialist workshop; useful for emerging ideas, but not equivalent
+#              to a main-conference paper.
+#   - kind: conference | journal | workshop
+#
+# Resolver metadata:
+#   - openalex: fixed OpenAlex source ID.
+#   - openalex_search: exact-title fallback; resolve once and cache in data/venue_ids.json.
+#   - s2: Semantic Scholar venue aliases for sources that are not reliably represented
+#         in OpenAlex (e.g. some OpenReview/PMLR/SIAM proceedings).
+#
+# Do not interpret tiers as publication probabilities. Venue fit and paper quality matter.
+# The allowlist is intentionally selective; add a venue only when it contributes a
+# meaningful research community or a useful specialist literature stream.
+
+venues:
+  neurips:
+    label: NeurIPS
+    full: Advances in Neural Information Processing Systems
+    kind: conference
+    tier: 1
+    openalex: S4363606243
+  icml:
+    label: ICML
+    full: International Conference on Machine Learning
+    kind: conference
+    tier: 1
+    openreview: "ICML.cc/{year}/Conference"
+    pub_month: 7
+  iclr:
+    label: ICLR
+    full: International Conference on Learning Representations
+    kind: conference
+    tier: 1
+    openreview: "ICLR.cc/{year}/Conference"
+    pub_month: 4
+  colm:
+    label: COLM
+    full: Conference on Language Modeling
+    kind: conference
+    tier: 1
+    openreview: "colmweb.org/COLM/{year}/Conference"
+    pub_month: 10
+  aaai:
+    label: AAAI
+    full: AAAI Conference on Artificial Intelligence
+    kind: conference
+    tier: 1
+    openalex: S4210191458
+  ijcai:
+    label: IJCAI
+    full: International Joint Conference on Artificial Intelligence
+    kind: conference
+    tier: 1
+    openalex: S4306419999
+  aistats:
+    label: AISTATS
+    full: International Conference on Artificial Intelligence and Statistics
+    kind: conference
+    tier: 2
+    s2:
+    - International Conference on Artificial Intelligence and Statistics
+    - AISTATS
+  uai:
+    label: UAI
+    full: Conference on Uncertainty in Artificial Intelligence
+    kind: conference
+    tier: 2
+    s2:
+    - Uncertainty in Artificial Intelligence
+    - UAI
+  jmlr:
+    label: JMLR
+    full: Journal of Machine Learning Research
+    kind: journal
+    tier: 1
+    openalex: S118988714
+  tmlr:
+    label: TMLR
+    full: Transactions on Machine Learning Research
+    kind: journal
+    tier: 1
+    openreview: "TMLR"
+  jair:
+    label: JAIR
+    full: Journal of Artificial Intelligence Research
+    kind: journal
+    tier: 1
+    openalex: S139930977
+  tacl:
+    label: TACL
+    full: Transactions of the Association for Computational Linguistics
+    kind: journal
+    tier: 1
+    openalex: S2729999759
+  computational_linguistics:
+    label: Computational Linguistics
+    full: Computational Linguistics
+    kind: journal
+    tier: 1
+    openalex: S155526855
+  acl:
+    label: ACL
+    full: Annual Meeting of the Association for Computational Linguistics
+    kind: conference
+    tier: 1
+    openalex: S4393915740
+  emnlp:
+    label: EMNLP
+    full: Conference on Empirical Methods in Natural Language Processing
+    kind: conference
+    tier: 1
+    openalex: S4363608991
+  naacl:
+    label: NAACL
+    full: North American Chapter of the Association for Computational Linguistics
+    kind: conference
+    tier: 2
+    openalex: S4363608774
+  eacl:
+    label: EACL
+    full: Conference of the European Chapter of the Association for Computational Linguistics
+    kind: conference
+    tier: 2
+    openalex: S4306418011
+  coling:
+    label: COLING
+    full: International Conference on Computational Linguistics
+    kind: conference
+    tier: 2
+    openalex: S4306419219
+  conll:
+    label: CoNLL
+    full: Conference on Computational Natural Language Learning
+    kind: conference
+    tier: 2
+    openalex_search: Conference on Computational Natural Language Learning
+  findings_acl:
+    label: Findings of ACL
+    full: 'Findings of the Association for Computational Linguistics: ACL'
+    kind: conference
+    tier: 2
+    openalex: S4363605144
+  findings_naacl:
+    label: Findings of NAACL
+    full: 'Findings of the Association for Computational Linguistics: NAACL'
+    kind: conference
+    tier: 2
+    openalex: S4363605604
+  findings_emnlp:
+    label: Findings of EMNLP
+    full: 'Findings of the Association for Computational Linguistics: EMNLP'
+    kind: conference
+    tier: 2
+    openalex: S7407096085
+  sigir:
+    label: SIGIR
+    full: ACM SIGIR Conference on Research and Development in Information Retrieval
+    kind: conference
+    tier: 1
+    openalex_search: ACM SIGIR Conference on Research and Development in Information
+      Retrieval
+  wsdm:
+    label: WSDM
+    full: ACM International Conference on Web Search and Data Mining
+    kind: conference
+    tier: 2
+    openalex: S4363608885
+  cikm:
+    label: CIKM
+    full: ACM International Conference on Information and Knowledge Management
+    kind: conference
+    tier: 2
+    openalex: S4393918199
+  ecir:
+    label: ECIR
+    full: European Conference on Information Retrieval
+    kind: conference
+    tier: 2
+    s2:
+    - "European Conference on Information Retrieval"
+  www:
+    label: WWW
+    full: International World Wide Web Conference
+    kind: conference
+    tier: 1
+    openalex: S7407088480
+  tois:
+    label: ACM TOIS
+    full: ACM Transactions on Information Systems
+    kind: journal
+    tier: 2
+    openalex_search: ACM Transactions on Information Systems
+  ipm:
+    label: IP&M
+    full: Information Processing and Management
+    kind: journal
+    tier: 2
+    openalex_search: Information Processing and Management
+  cvpr:
+    label: CVPR
+    full: IEEE/CVF Conference on Computer Vision and Pattern Recognition
+    kind: conference
+    tier: 1
+    openalex_search: IEEE/CVF Conference on Computer Vision and Pattern Recognition
+  iccv:
+    label: ICCV
+    full: IEEE/CVF International Conference on Computer Vision
+    kind: conference
+    tier: 1
+    openalex_search: IEEE/CVF International Conference on Computer Vision
+  eccv:
+    label: ECCV
+    full: European Conference on Computer Vision
+    kind: conference
+    tier: 1
+    s2:
+    - "European Conference on Computer Vision"
+  wacv:
+    label: WACV
+    full: IEEE/CVF Winter Conference on Applications of Computer Vision
+    kind: conference
+    tier: 2
+    openalex_search: IEEE/CVF Winter Conference on Applications of Computer Vision
+  acmmm:
+    label: ACM Multimedia
+    full: ACM International Conference on Multimedia
+    kind: conference
+    tier: 1
+    openalex_search: ACM International Conference on Multimedia
+  icdar:
+    label: ICDAR
+    full: International Conference on Document Analysis and Recognition
+    kind: conference
+    tier: 2
+    s2:
+    - "International Conference on Document Analysis and Recognition"
+  tpami:
+    label: IEEE TPAMI
+    full: IEEE Transactions on Pattern Analysis and Machine Intelligence
+    kind: journal
+    tier: 1
+    openalex_search: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  ijcv:
+    label: IJCV
+    full: International Journal of Computer Vision
+    kind: journal
+    tier: 2
+    openalex_search: International Journal of Computer Vision
+  miccai:
+    label: MICCAI
+    full: Medical Image Computing and Computer Assisted Intervention
+    kind: conference
+    tier: 1
+    s2:
+    - "Medical Image Computing and Computer Assisted Intervention – MICCAI 2024"
+  midl:
+    label: MIDL
+    full: Medical Imaging with Deep Learning
+    kind: conference
+    tier: 1
+    s2:
+    - "MIDL"
+  chil:
+    label: CHIL
+    full: ACM Conference on Health, Inference, and Learning
+    kind: conference
+    tier: 2
+    s2:
+    - "CHIL"
+  isbi:
+    label: ISBI
+    full: IEEE International Symposium on Biomedical Imaging
+    kind: conference
+    tier: 2
+    openalex_search: IEEE International Symposium on Biomedical Imaging
+  ieee_bhi:
+    label: IEEE BHI
+    full: IEEE-EMBS International Conference on Biomedical and Health Informatics
+    kind: conference
+    tier: 2
+    openalex_search: IEEE-EMBS International Conference on Biomedical and Health Informatics
+  media:
+    label: Medical Image Analysis
+    full: Medical Image Analysis
+    kind: journal
+    tier: 1
+    openalex_search: Medical Image Analysis
+  tmi:
+    label: IEEE TMI
+    full: IEEE Transactions on Medical Imaging
+    kind: journal
+    tier: 1
+    openalex_search: IEEE Transactions on Medical Imaging
+  npj_digital_medicine:
+    label: npj Digital Medicine
+    full: npj Digital Medicine
+    kind: journal
+    tier: 2
+    openalex_search: npj Digital Medicine
+  recomb:
+    label: RECOMB
+    full: Research in Computational Molecular Biology
+    kind: conference
+    tier: 1
+    s2:
+    - "Research in Computational Molecular Biology"
+  psb:
+    label: PSB
+    full: Pacific Symposium on Biocomputing
+    kind: conference
+    tier: 2
+    openalex_search: Pacific Symposium on Biocomputing
+  bibm:
+    label: IEEE BIBM
+    full: IEEE International Conference on Bioinformatics and Biomedicine
+    kind: conference
+    tier: 2
+    openalex_search: IEEE International Conference on Bioinformatics and Biomedicine
+  acm_bcb:
+    label: ACM-BCB
+    full: ACM Conference on Bioinformatics, Computational Biology, and Health Informatics
+    kind: conference
+    tier: 2
+    openalex_search: ACM Conference on Bioinformatics, Computational Biology, and Health
+      Informatics
+  bioinformatics:
+    label: Bioinformatics
+    full: Bioinformatics
+    kind: journal
+    tier: 1
+    openalex_search: Bioinformatics
+  plos_comp_bio:
+    label: PLOS Comp Biol
+    full: PLOS Computational Biology
+    kind: journal
+    tier: 1
+    openalex_search: PLOS Computational Biology
+  bib:
+    label: Briefings in Bioinformatics
+    full: Briefings in Bioinformatics
+    kind: journal
+    tier: 2
+    openalex_search: Briefings in Bioinformatics
+  jcim:
+    label: JCIM
+    full: Journal of Chemical Information and Modeling
+    kind: journal
+    tier: 2
+    openalex_search: Journal of Chemical Information and Modeling
+  j_comput_neurosci:
+    label: J Comput Neurosci
+    full: Journal of Computational Neuroscience
+    kind: journal
+    tier: 2
+    openalex_search: Journal of Computational Neuroscience
+  neural_computation:
+    label: Neural Computation
+    full: Neural Computation
+    kind: journal
+    tier: 2
+    openalex_search: Neural Computation
+  l4dc:
+    label: L4DC
+    full: Learning for Dynamics and Control
+    kind: conference
+    tier: 1
+    s2:
+    - "Learning for Dynamics and Control – L4DC 2024"
+  siam_sisc:
+    label: SIAM J Sci Comput
+    full: SIAM Journal on Scientific Computing
+    kind: journal
+    tier: 1
+    openalex_search: SIAM Journal on Scientific Computing
+  jcp:
+    label: J Comput Phys
+    full: Journal of Computational Physics
+    kind: journal
+    tier: 1
+    openalex_search: Journal of Computational Physics
+  kdd:
+    label: KDD
+    full: ACM SIGKDD Conference on Knowledge Discovery and Data Mining
+    kind: conference
+    tier: 1
+    openalex: S4363608767
+  icdm:
+    label: ICDM
+    full: IEEE International Conference on Data Mining
+    kind: conference
+    tier: 2
+    openalex: S4210214883
+  sdm:
+    label: SDM
+    full: SIAM International Conference on Data Mining
+    kind: conference
+    tier: 2
+    s2:
+    - SIAM International Conference on Data Mining
+  recsys:
+    label: RecSys
+    full: ACM Conference on Recommender Systems
+    kind: conference
+    tier: 1
+    openalex_search: ACM Conference on Recommender Systems
+  vldb:
+    label: PVLDB
+    full: Proceedings of the VLDB Endowment
+    kind: journal
+    tier: 1
+    openalex: S4210226185
+  sigmod:
+    label: SIGMOD
+    full: ACM SIGMOD International Conference on Management of Data
+    kind: conference
+    tier: 1
+    openalex: S4393915683
+  icde:
+    label: ICDE
+    full: IEEE International Conference on Data Engineering
+    kind: conference
+    tier: 1
+    openalex_search: IEEE International Conference on Data Engineering
+  tkde:
+    label: IEEE TKDE
+    full: IEEE Transactions on Knowledge and Data Engineering
+    kind: journal
+    tier: 2
+    openalex: S30698027
+  tkdd:
+    label: ACM TKDD
+    full: ACM Transactions on Knowledge Discovery from Data
+    kind: journal
+    tier: 2
+    openalex: S41523882
+  dmkd:
+    label: DMKD
+    full: Data Mining and Knowledge Discovery
+    kind: journal
+    tier: 2
+    openalex: S121920818
+  icra:
+    label: ICRA
+    full: IEEE International Conference on Robotics and Automation
+    kind: conference
+    tier: 1
+    openalex_search: IEEE International Conference on Robotics and Automation
+  iros:
+    label: IROS
+    full: IEEE/RSJ International Conference on Intelligent Robots and Systems
+    kind: conference
+    tier: 1
+    openalex_search: IEEE/RSJ International Conference on Intelligent Robots and Systems
+  rss:
+    label: RSS
+    full: 'Robotics: Science and Systems'
+    kind: conference
+    tier: 1
+    openalex_search: 'Robotics: Science and Systems'
+  corl:
+    label: CoRL
+    full: Conference on Robot Learning
+    kind: conference
+    tier: 1
+    s2:
+    - "Conference on Robot Learning"
+  aamas:
+    label: AAMAS
+    full: International Conference on Autonomous Agents and Multiagent Systems
+    kind: conference
+    tier: 2
+    s2:
+    - "International Conference on Autonomous Agents and Multiagent Systems – AAMAS 2024"
+  icaps:
+    label: ICAPS
+    full: International Conference on Automated Planning and Scheduling
+    kind: conference
+    tier: 2
+    openalex_search: International Conference on Automated Planning and Scheduling
+  interspeech:
+    label: Interspeech
+    full: Interspeech
+    kind: conference
+    tier: 1
+    openalex_search: Interspeech
+  icassp:
+    label: ICASSP
+    full: IEEE International Conference on Acoustics, Speech and Signal Processing
+    kind: conference
+    tier: 1
+    openalex_search: IEEE International Conference on Acoustics, Speech and Signal Processing
+  ismir:
+    label: ISMIR
+    full: International Society for Music Information Retrieval Conference
+    kind: conference
+    tier: 2
+    s2:
+    - "International Society for Music Information Retrieval Conference"
+  igarss:
+    label: IGARSS
+    full: IEEE International Geoscience and Remote Sensing Symposium
+    kind: conference
+    tier: 2
+    openalex_search: IEEE International Geoscience and Remote Sensing Symposium
+  sigspatial:
+    label: SIGSPATIAL
+    full: ACM SIGSPATIAL International Conference on Advances in Geographic Information
+      Systems
+    kind: conference
+    tier: 2
+    openalex_search: ACM SIGSPATIAL International Conference on Advances in Geographic
+      Information Systems
+  tgrs:
+    label: IEEE TGRS
+    full: IEEE Transactions on Geoscience and Remote Sensing
+    kind: journal
+    tier: 2
+    openalex_search: IEEE Transactions on Geoscience and Remote Sensing
+  isprs_j:
+    label: ISPRS J
+    full: ISPRS Journal of Photogrammetry and Remote Sensing
+    kind: journal
+    tier: 2
+    openalex_search: ISPRS Journal of Photogrammetry and Remote Sensing
+  icse:
+    label: ICSE
+    full: International Conference on Software Engineering
+    kind: conference
+    tier: 1
+    s2:
+    - "International Conference on Software Engineering"
+  ase:
+    label: ASE
+    full: IEEE/ACM International Conference on Automated Software Engineering
+    kind: conference
+    tier: 1
+    openalex_search: IEEE/ACM International Conference on Automated Software Engineering
+  issta:
+    label: ISSTA
+    full: ACM SIGSOFT International Symposium on Software Testing and Analysis
+    kind: conference
+    tier: 1
+    openalex_search: ACM SIGSOFT International Symposium on Software Testing and Analysis
+  msr:
+    label: MSR
+    full: International Conference on Mining Software Repositories
+    kind: conference
+    tier: 2
+    openalex_search: International Conference on Mining Software Repositories
+  tse:
+    label: IEEE TSE
+    full: IEEE Transactions on Software Engineering
+    kind: journal
+    tier: 2
+    openalex_search: IEEE Transactions on Software Engineering
+  tosem:
+    label: ACM TOSEM
+    full: ACM Transactions on Software Engineering and Methodology
+    kind: journal
+    tier: 2
+    openalex_search: ACM Transactions on Software Engineering and Methodology
+  mlsys:
+    label: MLSys
+    full: Conference on Machine Learning and Systems
+    kind: conference
+    tier: 1
+    s2:
+    - "Conference on Machine Learning and Systems"
+  osdi:
+    label: OSDI
+    full: USENIX Symposium on Operating Systems Design and Implementation
+    kind: conference
+    tier: 1
+    s2:
+    - "USENIX Symposium on Operating Systems Design and Implementation"
+  sosp:
+    label: SOSP
+    full: ACM Symposium on Operating Systems Principles
+    kind: conference
+    tier: 1
+    openalex_search: ACM Symposium on Operating Systems Principles
+  eurosys:
+    label: EuroSys
+    full: European Conference on Computer Systems
+    kind: conference
+    tier: 1
+    openalex_search: European Conference on Computer Systems
+  atc:
+    label: USENIX ATC
+    full: USENIX Annual Technical Conference
+    kind: conference
+    tier: 2
+    s2:
+    - "USENIX Annual Technical Conference"
+  asplos:
+    label: ASPLOS
+    full: ACM International Conference on Architectural Support for Programming Languages
+      and Operating Systems
+    kind: conference
+    tier: 1
+    openalex_search: ACM International Conference on Architectural Support for Programming
+      Languages and Operating Systems
+  isca:
+    label: ISCA
+    full: ACM/IEEE International Symposium on Computer Architecture
+    kind: conference
+    tier: 1
+    openalex_search: ACM/IEEE International Symposium on Computer Architecture
+  hpca:
+    label: HPCA
+    full: IEEE International Symposium on High-Performance Computer Architecture
+    kind: conference
+    tier: 1
+    openalex_search: IEEE International Symposium on High-Performance Computer Architecture
+  ieee_sp:
+    label: IEEE S&P
+    full: IEEE Symposium on Security and Privacy
+    kind: conference
+    tier: 1
+    openalex: S4210233669
+  usenix_security:
+    label: USENIX Security
+    full: USENIX Security Symposium
+    kind: conference
+    tier: 1
+    openalex: S4306421123
+  ccs:
+    label: CCS
+    full: ACM SIGSAC Conference on Computer and Communications Security
+    kind: conference
+    tier: 1
+    openalex: S4393917527
+  ndss:
+    label: NDSS
+    full: Network and Distributed System Security Symposium
+    kind: conference
+    tier: 1
+    openalex: S4306420590
+  satml:
+    label: SaTML
+    full: IEEE Conference on Secure and Trustworthy Machine Learning
+    kind: conference
+    tier: 2
+    openalex: S7407087861
+  pets:
+    label: PETS
+    full: Privacy Enhancing Technologies Symposium
+    kind: conference
+    tier: 2
+    s2:
+    - "PETS"
+  aies:
+    label: AIES
+    full: AAAI/ACM Conference on AI, Ethics, and Society
+    kind: conference
+    tier: 2
+    openalex_search: AAAI/ACM Conference on AI, Ethics, and Society
+  chi:
+    label: CHI
+    full: ACM Conference on Human Factors in Computing Systems
+    kind: conference
+    tier: 1
+    openalex_search: ACM Conference on Human Factors in Computing Systems
+  iui:
+    label: IUI
+    full: ACM International Conference on Intelligent User Interfaces
+    kind: conference
+    tier: 2
+    openalex_search: ACM International Conference on Intelligent User Interfaces
+  cscw:
+    label: CSCW
+    full: ACM Conference on Computer-Supported Cooperative Work and Social Computing
+    kind: conference
+    tier: 2
+    openalex_search: ACM Conference on Computer-Supported Cooperative Work and Social
+      Computing
+  aied:
+    label: AIED
+    full: International Conference on Artificial Intelligence in Education
+    kind: conference
+    tier: 2
+    openalex_search: International Conference on Artificial Intelligence in Education
+  lak:
+    label: LAK
+    full: International Conference on Learning Analytics and Knowledge
+    kind: conference
+    tier: 2
+    openalex_search: International Conference on Learning Analytics and Knowledge
+  icaif:
+    label: ICAIF
+    full: ACM International Conference on AI in Finance
+    kind: conference
+    tier: 2
+    openalex_search: ACM International Conference on AI in Finance
+  blackboxnlp:
+    label: BlackboxNLP
+    full: BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks
+    kind: workshop
+    tier: 3
+    openalex: S7407088969
+  mlcb:
+    label: MLCB
+    full: Machine Learning in Computational Biology
+    kind: workshop
+    tier: 3
+    s2:
+    - "MLCB"
+  scientific_data:
+    label: Scientific Data
+    full: Scientific Data
+    kind: journal
+    tier: 2
+    openalex: S2607323502
+  tnnls:
+    label: IEEE TNNLS
+    full: IEEE Transactions on Neural Networks and Learning Systems
+    kind: journal
+    tier: 2
+    openalex: S4210175523
+  pattern_recognition:
+    label: Pattern Recognition
+    full: Pattern Recognition
+    kind: journal
+    tier: 2
+    openalex: S414566
+  neural_networks:
+    label: Neural Networks
+    full: Neural Networks
+    kind: journal
+    tier: 2
+    openalex: S123019304
+  t_signal_processing:
+    label: IEEE TSP
+    full: IEEE Transactions on Signal Processing
+    kind: journal
+    tier: 2
+    openalex_search: IEEE Transactions on Signal Processing
+
+  # Added venues: resolver-backed entries; IDs are intentionally not fabricated.
+  ecml_pkdd:
+    label: ECML-PKDD
+    full: European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases
+    kind: conference
+    tier: 1
+    # Only "ECML PKDD" resolves in Semantic Scholar; the long form returns 0.
+    s2:
+    - "ECML PKDD"

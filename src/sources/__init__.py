@@ -1,14 +1,19 @@
-from .arxiv_source import discover_arxiv
 from .base import Paper
-from .biorxiv_source import discover_biorxiv
-from .hf_source import discover_huggingface
-from .scholar import fetch_citations, search_top_cited
+from .openalex import discover_openalex
+from .openreview import discover_openreview
+from .scholar import (
+    enrich_citations_by_title,
+    fetch_citations,
+    has_api_key,
+    search_venue,
+)
 
 __all__ = [
     "Paper",
-    "discover_arxiv",
-    "discover_biorxiv",
-    "discover_huggingface",
+    "discover_openalex",
+    "discover_openreview",
+    "enrich_citations_by_title",
     "fetch_citations",
-    "search_top_cited",
+    "has_api_key",
+    "search_venue",
 ]

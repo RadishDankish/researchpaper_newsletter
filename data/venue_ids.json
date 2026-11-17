@@ -1,0 +1,338 @@
+{
+  "acm_bcb": {
+    "id": "S7407087958",
+    "name": "ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics (ACM-BCB)",
+    "recent_works": 377,
+    "score": 0.875
+  },
+  "acmmm": {
+    "id": "S4363608757",
+    "name": "ACM International Conference on Multimedia (ACM MM)",
+    "recent_works": 3479,
+    "score": 0.889
+  },
+  "aied": {
+    "id": "S7407119953",
+    "name": "International Conference on Artificial Intelligence in Education Technology and Data Science",
+    "recent_works": 26,
+    "score": 0.769
+  },
+  "aies": {
+    "id": "S5407048695",
+    "name": "Proceedings of the AAAI/ACM Conference on AI Ethics and Society",
+    "recent_works": 558,
+    "score": 1.0
+  },
+  "ase": {
+    "id": "S4363608212",
+    "name": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+    "recent_works": 836,
+    "score": 0.933
+  },
+  "asplos": {
+    "id": "S7407086669",
+    "name": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+    "recent_works": 398,
+    "score": 0.889
+  },
+  "bib": {
+    "id": "S91767247",
+    "name": "Briefings in Bioinformatics",
+    "recent_works": 1535,
+    "score": 1.0
+  },
+  "bibm": {
+    "id": "S4363607730",
+    "name": "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+    "recent_works": 2410,
+    "score": 0.909
+  },
+  "bioinformatics": {
+    "id": "S52395412",
+    "name": "Bioinformatics",
+    "recent_works": 1569,
+    "score": 1.0
+  },
+  "chi": {
+    "id": "S4363607743",
+    "name": "CHI Conference on Human Factors in Computing Systems",
+    "recent_works": 2951,
+    "score": 0.833
+  },
+  "conll": {
+    "id": "S4306418031",
+    "name": "Conference on Computational Natural Language Learning",
+    "recent_works": 89,
+    "score": 1.0
+  },
+  "cscw": {
+    "id": "S7407086087",
+    "name": "ACM Conference on Computer Supported Cooperative Work (CSCW)",
+    "recent_works": 219,
+    "score": 0.8
+  },
+  "cvpr": {
+    "id": "S4363607748",
+    "name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+    "recent_works": 660,
+    "score": 0.875
+  },
+  "eurosys": {
+    "id": "S4306418317",
+    "name": "European Conference on Computer Systems",
+    "recent_works": 219,
+    "score": 1.0
+  },
+  "hpca": {
+    "id": "S4210184388",
+    "name": "IEEE International Symposium on High-Performance Computer Architecture (HPCA)",
+    "recent_works": 256,
+    "score": 0.933
+  },
+  "icaif": {
+    "id": "S7407087532",
+    "name": "ACM International Conference on AI in Finance (ICAIF)",
+    "recent_works": 326,
+    "score": 0.909
+  },
+  "icaps": {
+    "id": "S4387283601",
+    "name": "Proceedings of the International Conference on Automated Planning and Scheduling",
+    "recent_works": 142,
+    "score": 1.0
+  },
+  "icassp": {
+    "id": "S4363607879",
+    "name": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "recent_works": 7900,
+    "score": 1.0
+  },
+  "iccv": {
+    "id": "S4363607764",
+    "name": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "recent_works": 2709,
+    "score": 0.923
+  },
+  "icde": {
+    "id": "S4210210321",
+    "name": "IEEE International Conference on Data Engineering (ICDE)",
+    "recent_works": 762,
+    "score": 0.909
+  },
+  "icra": {
+    "id": "S4210217939",
+    "name": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+    "recent_works": 3381,
+    "score": 1.0
+  },
+  "ieee_bhi": {
+    "id": "S4393918972",
+    "name": "IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI ...)",
+    "recent_works": 118,
+    "score": 0.933
+  },
+  "igarss": {
+    "id": "S4363604196",
+    "name": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+    "recent_works": 3367,
+    "score": 0.923
+  },
+  "ijcv": {
+    "id": "S25538012",
+    "name": "International Journal of Computer Vision",
+    "recent_works": 819,
+    "score": 1.0
+  },
+  "interspeech": {
+    "id": "S4393918409",
+    "name": "Interspeech (USB)",
+    "recent_works": 2423,
+    "score": 0.85
+  },
+  "ipm": {
+    "id": "S174847851",
+    "name": "Information Processing & Management",
+    "recent_works": 1134,
+    "score": 1.0
+  },
+  "iros": {
+    "id": "S4393918188",
+    "name": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "recent_works": 1988,
+    "score": 0.933
+  },
+  "isbi": {
+    "id": "S4363605129",
+    "name": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+    "recent_works": 1410,
+    "score": 0.909
+  },
+  "isca": {
+    "id": "S4393916863",
+    "name": "Proceedings - International Symposium on Computer Architecture/Proceedings",
+    "recent_works": 324,
+    "score": 0.8
+  },
+  "isprs_j": {
+    "id": "S173339282",
+    "name": "ISPRS Journal of Photogrammetry and Remote Sensing",
+    "recent_works": 932,
+    "score": 1.0
+  },
+  "issta": {
+    "id": "S7407085879",
+    "name": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+    "recent_works": 35,
+    "score": 0.933
+  },
+  "iui": {
+    "id": "S7407086775",
+    "name": "ACM International Conference on Intelligent User Interfaces (IUI)",
+    "recent_works": 328,
+    "score": 0.923
+  },
+  "j_comput_neurosci": {
+    "id": "S27455496",
+    "name": "Journal of Computational Neuroscience",
+    "recent_works": 74,
+    "score": 1.0
+  },
+  "jcim": {
+    "id": "S167262187",
+    "name": "Journal of Chemical Information and Modeling",
+    "recent_works": 2353,
+    "score": 1.0
+  },
+  "jcp": {
+    "id": "S148709879",
+    "name": "Journal of Computational Physics",
+    "recent_works": 1573,
+    "score": 1.0
+  },
+  "lak": {
+    "id": "S7407086742",
+    "name": "International Conference on Learning Analytics and Knowledge (LAK)",
+    "recent_works": 207,
+    "score": 0.909
+  },
+  "media": {
+    "id": "S116571295",
+    "name": "Medical Image Analysis",
+    "recent_works": 865,
+    "score": 1.0
+  },
+  "msr": {
+    "id": "S7407088599",
+    "name": "International Conference on Mining Software Repositories (MSR)",
+    "recent_works": 271,
+    "score": 0.909
+  },
+  "neural_computation": {
+    "id": "S207023548",
+    "name": "Neural Computation",
+    "recent_works": 123,
+    "score": 1.0
+  },
+  "npj_digital_medicine": {
+    "id": "S4210195431",
+    "name": "npj Digital Medicine",
+    "recent_works": 2102,
+    "score": 1.0
+  },
+  "plos_comp_bio": {
+    "id": "S86033158",
+    "name": "PLoS Computational Biology",
+    "recent_works": 1852,
+    "score": 1.0
+  },
+  "psb": {
+    "id": "S7407088813",
+    "name": "Pacific Symposium on Biocomputing (PSB)",
+    "recent_works": 123,
+    "score": 0.857
+  },
+  "recsys": {
+    "id": "S7407086088",
+    "name": "ACM Conference on Recommender Systems (RecSys)",
+    "recent_works": 523,
+    "score": 0.889
+  },
+  "rss": {
+    "id": "S4306420803",
+    "name": "Robotics: Science and Systems",
+    "recent_works": 371,
+    "score": 1.0
+  },
+  "siam_sisc": {
+    "id": "S165512578",
+    "name": "SIAM Journal on Scientific Computing",
+    "recent_works": 517,
+    "score": 1.0
+  },
+  "sigir": {
+    "id": "S4363608773",
+    "name": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "recent_works": 1225,
+    "score": 0.933
+  },
+  "sigspatial": {
+    "id": "S7407088447",
+    "name": "ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)",
+    "recent_works": 193,
+    "score": 0.941
+  },
+  "sosp": {
+    "id": "S7407089168",
+    "name": "ACM SIGOPS Symposium on Operating Systems Principles (SOSP)",
+    "recent_works": 118,
+    "score": 0.833
+  },
+  "t_signal_processing": {
+    "id": "S168680287",
+    "name": "IEEE Transactions on Signal Processing",
+    "recent_works": 667,
+    "score": 1.0
+  },
+  "tgrs": {
+    "id": "S111326731",
+    "name": "IEEE Transactions on Geoscience and Remote Sensing",
+    "recent_works": 5392,
+    "score": 1.0
+  },
+  "tmi": {
+    "id": "S58069681",
+    "name": "IEEE Transactions on Medical Imaging",
+    "recent_works": 790,
+    "score": 1.0
+  },
+  "tois": {
+    "id": "S4394735545",
+    "name": "ACM Transactions on Information Systems",
+    "recent_works": 336,
+    "score": 1.0
+  },
+  "tosem": {
+    "id": "S142627899",
+    "name": "ACM Transactions on Software Engineering and Methodology",
+    "recent_works": 849,
+    "score": 1.0
+  },
+  "tpami": {
+    "id": "S199944782",
+    "name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "recent_works": 1933,
+    "score": 1.0
+  },
+  "tse": {
+    "id": "S8351582",
+    "name": "IEEE Transactions on Software Engineering",
+    "recent_works": 471,
+    "score": 1.0
+  },
+  "wacv": {
+    "id": "S4393918690",
+    "name": "IEEE Winter Conference on Applications of Computer Vision",
+    "recent_works": 1780,
+    "score": 0.923
+  }
+}
