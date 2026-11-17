@@ -594,6 +594,13 @@
       "title": "OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining",
       "domain": "Robotics",
       "sent_at": "2026-11-16T10:25:33.654897+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "2611.21422v1",
+      "title": "Rubric-Based AES with LLM Ensembles: Scoring of Student Responses in Critical Online Reasoning Using Ensembles of LLMs",
+      "domain": "Large Language Models",
+      "sent_at": "2026-11-17T11:23:07.630953+00:00"
     }
   ]
 }
