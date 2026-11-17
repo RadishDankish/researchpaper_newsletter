@@ -601,6 +601,86 @@
       "title": "Rubric-Based AES with LLM Ensembles: Scoring of Student Responses in Critical Online Reasoning Using Ensembles of LLMs",
       "domain": "Large Language Models",
       "sent_at": "2026-11-17T11:23:07.630953+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "itonej9GIV",
+      "dedupe_key": "title:robotwin 2 0 a scalable data generator and benchmark with strong domain randomization for robust bimanual robotic manipulation",
+      "title": "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-11-17T21:39:46.828872+00:00",
+      "sent_at": "2026-11-17T21:49:48.390265+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "nj1oXU2tln",
+      "dedupe_key": "title:codetaste can llms generate human level code refactorings",
+      "title": "CodeTaste: Can LLMs Generate Human-Level Code Refactorings?",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-11-17T21:39:46.828872+00:00",
+      "sent_at": "2026-11-17T21:49:48.390294+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "W85McJPVMI",
+      "dedupe_key": "title:asymob algebraic symbolic mathematical operations benchmark",
+      "title": "ASyMOB: Algebraic Symbolic Mathematical Operations Benchmark",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-11-17T21:39:46.828872+00:00",
+      "sent_at": "2026-11-17T21:49:48.390302+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "AMI4RvJaS0",
+      "dedupe_key": "title:iacw intent aware controllable watermarking for scalable authorial intent attribution",
+      "title": "IACW: Intent-Aware Controllable Watermarking for Scalable Authorial Intent Attribution",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-17T21:39:46.828872+00:00",
+      "sent_at": "2026-11-17T21:49:48.390309+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Azk4mutSxF",
+      "dedupe_key": "title:d judge disrupting multi turn jailbreaks using semantics preserving output rewriting",
+      "title": "D-Judge: Disrupting Multi-Turn Jailbreaks using Semantics-Preserving Output Rewriting",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-17T21:39:46.828872+00:00",
+      "sent_at": "2026-11-17T21:49:48.390322+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "YFY4rGLJmW",
+      "dedupe_key": "title:outrunning llm cutoffs a live kernel crash resolution benchmark for all",
+      "title": "Outrunning LLM Cutoffs: A Live Kernel Crash Resolution Benchmark for All",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-17T21:39:46.828872+00:00",
+      "sent_at": "2026-11-17T21:49:48.390329+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "8dUJXm7MDS",
+      "dedupe_key": "title:a bayesian approach to quantify the uncertainty of human ratings in a single instance multimodal framework",
+      "title": "A Bayesian Approach to Quantify the Uncertainty of Human Ratings in a Single-Instance Multimodal Framework",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-17T21:39:46.828872+00:00",
+      "sent_at": "2026-11-17T21:49:48.390338+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "UCAda9kS57",
+      "dedupe_key": "title:swe rebench v2 language agnostic swe task collection at scale",
+      "title": "SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-17T21:39:46.828872+00:00",
+      "sent_at": "2026-11-17T21:49:48.390347+00:00"
     }
   ]
 }
