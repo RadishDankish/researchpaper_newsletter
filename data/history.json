@@ -761,6 +761,86 @@
       "role": "runner-up",
       "run_id": "2026-11-18T10:54:58.619909+00:00",
       "sent_at": "2026-11-18T10:59:20.602431+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1109/icra57385.2026.11696546",
+      "dedupe_key": "doi:10.1109/icra57385.2026.11696546",
+      "title": "MolmoAct: Action Reasoning Models that can Reason in Space",
+      "domain": "Agents and Tool Use",
+      "role": "pick",
+      "run_id": "2026-11-19T10:57:29.516538+00:00",
+      "sent_at": "2026-11-19T11:02:04.017988+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.15607/rss.2026.xxii.062",
+      "dedupe_key": "doi:10.15607/rss.2026.xxii.062",
+      "title": "PolaRiS: Scalable Real-to-Sim Evaluations for Generalist Robot Policies",
+      "domain": "Agents and Tool Use",
+      "role": "pick",
+      "run_id": "2026-11-19T10:57:29.516538+00:00",
+      "sent_at": "2026-11-19T11:02:04.018009+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "s8cdRWLTCc",
+      "dedupe_key": "title:scaling vision transformers for functional mri with flat maps",
+      "title": "Scaling Vision Transformers for Functional MRI with Flat Maps",
+      "domain": "Agents and Tool Use",
+      "role": "pick",
+      "run_id": "2026-11-19T10:57:29.516538+00:00",
+      "sent_at": "2026-11-19T11:02:04.018026+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.15607/rss.2026.xxii.092",
+      "dedupe_key": "doi:10.15607/rss.2026.xxii.092",
+      "title": "EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-11-19T10:57:29.516538+00:00",
+      "sent_at": "2026-11-19T11:02:04.018029+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1109/icra57385.2026.11696190",
+      "dedupe_key": "doi:10.1109/icra57385.2026.11696190",
+      "title": "StreamVLN: Streaming Vision-and-Language Navigation via SlowFast Context Modeling",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-11-19T10:57:29.516538+00:00",
+      "sent_at": "2026-11-19T11:02:04.018036+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1609/aaai.v40i21.38816",
+      "dedupe_key": "doi:10.1609/aaai.v40i21.38816",
+      "title": "UI-R1: Enhancing Efficient Action Prediction of GUI Agents by Reinforcement Learning",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-11-19T10:57:29.516538+00:00",
+      "sent_at": "2026-11-19T11:02:04.018039+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.15607/rss.2026.xxii.210",
+      "dedupe_key": "doi:10.15607/rss.2026.xxii.210",
+      "title": "LDA-1B: Scaling Latent Dynamics Action Model via Universal Embodied Data Ingestion",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-11-19T10:57:29.516538+00:00",
+      "sent_at": "2026-11-19T11:02:04.018042+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "FlnQlvkYR3",
+      "dedupe_key": "title:skilltrojan backdoor attacks on skill based agent systems",
+      "title": "SkillTrojan: Backdoor Attacks on Skill-Based Agent Systems",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-11-19T10:57:29.516538+00:00",
+      "sent_at": "2026-11-19T11:02:04.018048+00:00"
     }
   ]
 }
