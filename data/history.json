@@ -841,6 +841,86 @@
       "role": "runner-up",
       "run_id": "2026-11-19T10:57:29.516538+00:00",
       "sent_at": "2026-11-19T11:02:04.018048+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1162/tacl.a.628",
+      "dedupe_key": "doi:10.1162/tacl.a.628",
+      "title": "VoiceBench: Benchmarking LLM-Based Voice Assistants",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-11-20T10:46:03.444193+00:00",
+      "sent_at": "2026-11-20T10:50:21.760056+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.18653/2026.emnlp-main.2229",
+      "dedupe_key": "doi:10.18653/2026.emnlp-main.2229",
+      "title": "ArtifactsBench: Bridging the Visual-Interactive Gap in LLM Code Generation Evaluation",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-11-20T10:46:03.444193+00:00",
+      "sent_at": "2026-11-20T10:50:21.760080+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.18653/v1/2026.acl-long.888",
+      "dedupe_key": "doi:10.18653/v1/2026.acl-long.888",
+      "title": "CodeJudgeBench: Benchmarking LLM-as-a-Judge for Coding Tasks",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-11-20T10:46:03.444193+00:00",
+      "sent_at": "2026-11-20T10:50:21.760086+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1162/tacl.a.47",
+      "dedupe_key": "doi:10.1162/tacl.a.47",
+      "title": "Benchmarking Linguistic Diversity of Large Language Models",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-20T10:46:03.444193+00:00",
+      "sent_at": "2026-11-20T10:50:21.760091+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "kGSwStubjL",
+      "dedupe_key": "title:multihal multilingual dataset for knowledge graph grounded evaluation of llm hallucinations",
+      "title": "MultiHal: Multilingual Dataset for Knowledge-Graph Grounded Evaluation of LLM Hallucinations",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-20T10:46:03.444193+00:00",
+      "sent_at": "2026-11-20T10:50:21.760128+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "7xppFNbcXM",
+      "dedupe_key": "title:beyond literal translation evaluating cultural effectiveness in social media ugc",
+      "title": "Beyond Literal Translation: Evaluating Cultural Effectiveness in Social Media UGC",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-20T10:46:03.444193+00:00",
+      "sent_at": "2026-11-20T10:50:21.760139+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "snio4e2nHU",
+      "dedupe_key": "title:evaluating llm uncertainty in long form generation using deterministic ground truth",
+      "title": "Evaluating LLM Uncertainty in Long-Form Generation Using Deterministic Ground Truth",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-20T10:46:03.444193+00:00",
+      "sent_at": "2026-11-20T10:50:21.760148+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "ds3ZOevkwx",
+      "dedupe_key": "title:strategic navigation or stochastic search how agents and humans reason over document collections",
+      "title": "Strategic Navigation or Stochastic Search? How Agents and Humans Reason Over Document Collections",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-20T10:46:03.444193+00:00",
+      "sent_at": "2026-11-20T10:50:21.760160+00:00"
     }
   ]
 }
