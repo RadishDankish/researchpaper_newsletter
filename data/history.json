@@ -921,6 +921,86 @@
       "role": "runner-up",
       "run_id": "2026-11-20T10:46:03.444193+00:00",
       "sent_at": "2026-11-20T10:50:21.760160+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "qmCpJtFZra",
+      "dedupe_key": "title:scaling atomistic protein binder design with generative pretraining and test time compute",
+      "title": "Scaling Atomistic Protein Binder Design with Generative Pretraining and Test-Time Compute",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "pick",
+      "run_id": "2026-11-21T10:28:58.968056+00:00",
+      "sent_at": "2026-11-21T10:33:27.387450+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "6Jd5aBml0y",
+      "dedupe_key": "title:oxtal an all atom diffusion model for organic crystal structure prediction",
+      "title": "OXtal: An All-Atom Diffusion Model for Organic Crystal Structure Prediction",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "pick",
+      "run_id": "2026-11-21T10:28:58.968056+00:00",
+      "sent_at": "2026-11-21T10:33:27.387479+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "BsA2GNkJhz",
+      "dedupe_key": "title:cellagent llm driven multi agent framework for natural language based single cell analysis",
+      "title": "CellAgent: LLM-Driven Multi-Agent Framework for Natural Language-Based Single-Cell Analysis",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "pick",
+      "run_id": "2026-11-21T10:28:58.968056+00:00",
+      "sent_at": "2026-11-21T10:33:27.387492+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "nrXxVDYMMF",
+      "dedupe_key": "title:made benchmark environments for closed loop materials discovery",
+      "title": "MADE: Benchmark Environments for Closed-Loop Materials Discovery",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-11-21T10:28:58.968056+00:00",
+      "sent_at": "2026-11-21T10:33:27.387501+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "7LoFonLZqs",
+      "dedupe_key": "title:greater than the sum of its parts building substructure into protein encoding models",
+      "title": "Greater than the Sum of Its Parts: Building Substructure into Protein Encoding Models",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-11-21T10:28:58.968056+00:00",
+      "sent_at": "2026-11-21T10:33:27.387517+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "IBDryWLx87",
+      "dedupe_key": "title:physics informed pre training on efficient electron density images for organic material property prediction",
+      "title": "Physics-Informed Pre-training on Efficient Electron-Density Images for Organic Material Property Prediction",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-11-21T10:28:58.968056+00:00",
+      "sent_at": "2026-11-21T10:33:27.387528+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1371/journal.pcbi.1012760",
+      "dedupe_key": "doi:10.1371/journal.pcbi.1012760",
+      "title": "scRepertoire 2: Enhanced and efficient toolkit for single-cell immune profiling",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-11-21T10:28:58.968056+00:00",
+      "sent_at": "2026-11-21T10:33:27.387532+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "cpKJ2GlnYT",
+      "dedupe_key": "title:relative entropy estimation in function space theory and applications to trajectory inference",
+      "title": "Relative Entropy Estimation in Function Space: Theory and Applications to Trajectory Inference",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-11-21T10:28:58.968056+00:00",
+      "sent_at": "2026-11-21T10:33:27.387544+00:00"
     }
   ]
 }
