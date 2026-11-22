@@ -1001,6 +1001,86 @@
       "role": "runner-up",
       "run_id": "2026-11-21T10:28:58.968056+00:00",
       "sent_at": "2026-11-21T10:33:27.387544+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "ktQsqAjXsX",
+      "dedupe_key": "title:unidrag unified multi field prediction and robust shape optimization for vehicle aerodynamics",
+      "title": "UniDrag: Unified Multi-Field Prediction and Robust Shape Optimization for Vehicle Aerodynamics",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-11-22T10:33:17.599403+00:00",
+      "sent_at": "2026-11-22T10:38:41.714220+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "EGvoEpzkWG",
+      "dedupe_key": "title:mmpd bench bridging multimodal fission with multi polarimetric modalities decomposition",
+      "title": "MMPD-Bench: Bridging Multimodal Fission with Multi-Polarimetric Modalities Decomposition",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-11-22T10:33:17.599403+00:00",
+      "sent_at": "2026-11-22T10:38:41.714246+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "sWyX1BpeN4",
+      "dedupe_key": "title:manipulation as in simulation enabling accurate geometry perception in robots",
+      "title": "Manipulation as in Simulation: Enabling Accurate Geometry Perception in Robots",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-11-22T10:33:17.599403+00:00",
+      "sent_at": "2026-11-22T10:38:41.714257+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Y2lYfMD0z8",
+      "dedupe_key": "title:colorful pinball density weighted quantile regression for conditional guarantee of conformal prediction",
+      "title": "Colorful Pinball: Density-Weighted Quantile Regression for Conditional Guarantee of Conformal Prediction",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-11-22T10:33:17.599403+00:00",
+      "sent_at": "2026-11-22T10:38:41.714269+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "vKVzihkbQo",
+      "dedupe_key": "title:diffwind physics informed differentiable modeling of wind driven object dynamics",
+      "title": "DiffWind: Physics-Informed Differentiable Modeling of Wind-Driven Object Dynamics",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-11-22T10:33:17.599403+00:00",
+      "sent_at": "2026-11-22T10:38:41.714283+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "ww57OvgpP9",
+      "dedupe_key": "title:simulcost a cost aware benchmark and toolkit for automating physics simulations with llms",
+      "title": "SimulCost: A Cost-Aware Benchmark and Toolkit for Automating Physics Simulations with LLMs",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-11-22T10:33:17.599403+00:00",
+      "sent_at": "2026-11-22T10:38:41.714291+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "kcFEpBagea",
+      "dedupe_key": "title:openpros a large scale dataset for limited view prostate ultrasound computed tomography",
+      "title": "OpenPros: A Large-Scale Dataset for Limited View Prostate Ultrasound Computed Tomography",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-11-22T10:33:17.599403+00:00",
+      "sent_at": "2026-11-22T10:38:41.714298+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "HTlNhKxcrc",
+      "dedupe_key": "title:benchmarking physics informed time series models for operational global station weather forecasting",
+      "title": "Benchmarking Physics-Informed Time-Series Models for Operational Global Station Weather Forecasting",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-11-22T10:33:17.599403+00:00",
+      "sent_at": "2026-11-22T10:38:41.714305+00:00"
     }
   ]
 }
