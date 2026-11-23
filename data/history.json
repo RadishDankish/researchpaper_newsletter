@@ -1081,6 +1081,86 @@
       "role": "runner-up",
       "run_id": "2026-11-22T10:33:17.599403+00:00",
       "sent_at": "2026-11-22T10:38:41.714305+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "9lPq01iKOV",
+      "dedupe_key": "title:frustratingly simple retrieval improves challenging reasoning intensive benchmarks",
+      "title": "Frustratingly Simple Retrieval Improves Challenging, Reasoning-Intensive Benchmarks",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2026-11-23T11:33:16.643112+00:00",
+      "sent_at": "2026-11-23T11:38:15.854973+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "zPvdG1Va5Q",
+      "dedupe_key": "title:mathnet a global multimodal benchmark for mathematical reasoning and retrieval",
+      "title": "MathNet: A Global Multimodal Benchmark for Mathematical Reasoning and Retrieval",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2026-11-23T11:33:16.643112+00:00",
+      "sent_at": "2026-11-23T11:38:15.855006+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3805712.3809961",
+      "dedupe_key": "doi:10.1145/3805712.3809961",
+      "title": "Rank-R1: Enhancing Reasoning in LLM-based Document Rerankers via Reinforcement Learning",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2026-11-23T11:33:16.643112+00:00",
+      "sent_at": "2026-11-23T11:38:15.855012+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3774905.3793135",
+      "dedupe_key": "doi:10.1145/3774905.3793135",
+      "title": "QueryGym: A Toolkit for Reproducible LLM-Based Query Reformulation",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-11-23T11:33:16.643112+00:00",
+      "sent_at": "2026-11-23T11:38:15.855016+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3726302.3730092",
+      "dedupe_key": "doi:10.1145/3726302.3730092",
+      "title": "The Truth Becomes Clearer Through Debate! Multi-Agent Systems with Large Language Models Unmask Fake News",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-11-23T11:33:16.643112+00:00",
+      "sent_at": "2026-11-23T11:38:15.855025+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "i9q9xDMjG7",
+      "dedupe_key": "title:when to use graphs in rag a comprehensive analysis for graph retrieval augmented generation",
+      "title": "When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-11-23T11:33:16.643112+00:00",
+      "sent_at": "2026-11-23T11:38:15.855034+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "JEGDp1E4OH",
+      "dedupe_key": "title:mc search evaluating and enhancing multimodal agentic search with structured long reasoning chains",
+      "title": "MC-Search: Evaluating and Enhancing Multimodal Agentic Search with Structured Long Reasoning Chains",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-11-23T11:33:16.643112+00:00",
+      "sent_at": "2026-11-23T11:38:15.855043+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "fs2uDib85s",
+      "dedupe_key": "title:joint selection for large scale pre training data via policy gradient based mask learning",
+      "title": "Joint Selection for Large-Scale Pre-Training Data via Policy Gradient-based Mask Learning",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-11-23T11:33:16.643112+00:00",
+      "sent_at": "2026-11-23T11:38:15.855052+00:00"
     }
   ]
 }
