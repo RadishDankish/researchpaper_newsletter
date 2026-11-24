@@ -1161,6 +1161,86 @@
       "role": "runner-up",
       "run_id": "2026-11-23T11:33:16.643112+00:00",
       "sent_at": "2026-11-23T11:38:15.855052+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "rlVGCyjqnt",
+      "dedupe_key": "title:osf on pre training and scaling of sleep foundation models",
+      "title": "OSF: On Pre-training and Scaling of Sleep Foundation Models",
+      "domain": "Agents and Tool Use",
+      "role": "pick",
+      "run_id": "2026-11-24T13:07:22.955446+00:00",
+      "sent_at": "2026-11-24T13:11:46.792589+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "zQzmwG2Nue",
+      "dedupe_key": "title:vero a harness for agents to optimize agents",
+      "title": "VeRO: A Harness for Agents to Optimize Agents",
+      "domain": "Agents and Tool Use",
+      "role": "pick",
+      "run_id": "2026-11-24T13:07:22.955446+00:00",
+      "sent_at": "2026-11-24T13:11:46.792612+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "GHKj1XcSlt",
+      "dedupe_key": "title:sera soft verified efficient repository agents",
+      "title": "SERA: Soft-Verified Efficient Repository Agents",
+      "domain": "Agents and Tool Use",
+      "role": "pick",
+      "run_id": "2026-11-24T13:07:22.955446+00:00",
+      "sent_at": "2026-11-24T13:11:46.792620+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "MrcEFZ5ckv",
+      "dedupe_key": "title:threat2traffic multi agent environment synthesis for malware traffic generation from threat intelligence",
+      "title": "Threat2Traffic: Multi-Agent Environment Synthesis for Malware Traffic Generation from Threat Intelligence",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-11-24T13:07:22.955446+00:00",
+      "sent_at": "2026-11-24T13:11:46.792629+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "hnV1ku7cd0",
+      "dedupe_key": "title:spada a verifiable test driven agent for controllable parametric cad assembly generation",
+      "title": "SPADA: A Verifiable Test-Driven Agent for Controllable Parametric CAD Assembly Generation",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-11-24T13:07:22.955446+00:00",
+      "sent_at": "2026-11-24T13:11:46.792640+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "prZKQmxXmq",
+      "dedupe_key": "title:hierarchical image tokenization for multi scale image super resolution",
+      "title": "Hierarchical Image Tokenization for Multi-Scale Image Super Resolution",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-11-24T13:07:22.955446+00:00",
+      "sent_at": "2026-11-24T13:11:46.792646+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "HWTRHS26ZF",
+      "dedupe_key": "title:captcha solving for native gui agents automated reasoning action data generation and self corrective training",
+      "title": "CAPTCHA Solving for Native GUI Agents: Automated Reasoning-Action Data Generation and Self-Corrective Training",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-11-24T13:07:22.955446+00:00",
+      "sent_at": "2026-11-24T13:11:46.792654+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "0bPwAi78Iq",
+      "dedupe_key": "title:windeskground a benchmark for robust gui grounding in complex multi window desktop environments",
+      "title": "WinDeskGround: A Benchmark for Robust GUI Grounding in Complex Multi-Window Desktop Environments",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-11-24T13:07:22.955446+00:00",
+      "sent_at": "2026-11-24T13:11:46.792664+00:00"
     }
   ]
 }
