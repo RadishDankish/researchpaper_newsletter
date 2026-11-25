@@ -1241,6 +1241,86 @@
       "role": "runner-up",
       "run_id": "2026-11-24T13:07:22.955446+00:00",
       "sent_at": "2026-11-24T13:11:46.792664+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.24963/ijcai.2026/683",
+      "dedupe_key": "doi:10.24963/ijcai.2026/683",
+      "title": "Fin-PRM: A Domain-Specialized Process Reward Model for Financial Reasoning in Large Language Models",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-11-25T11:54:39.314979+00:00",
+      "sent_at": "2026-11-25T12:01:43.761773+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "aOL0RPDfTQ",
+      "dedupe_key": "title:qedbench quantifying the alignment gap in automated evaluation of university level mathematical proofs",
+      "title": "QEDBench: Quantifying the Alignment Gap in Automated Evaluation of University-Level Mathematical Proofs",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-11-25T11:54:39.314979+00:00",
+      "sent_at": "2026-11-25T12:01:43.761821+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "20x0qoSG2f",
+      "dedupe_key": "title:spreadsheetarena decomposing preference in llm generation of spreadsheet workbooks",
+      "title": "SpreadsheetArena: Decomposing Preference in LLM Generation of Spreadsheet Workbooks",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-11-25T11:54:39.314979+00:00",
+      "sent_at": "2026-11-25T12:01:43.761827+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "fVso2kGVrF",
+      "dedupe_key": "title:explanations are a means to an end decision theoretic explanation evaluation",
+      "title": "Explanations are a Means to an End: Decision Theoretic Explanation Evaluation",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-25T11:54:39.314979+00:00",
+      "sent_at": "2026-11-25T12:01:43.761834+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "amwGknX1Bx",
+      "dedupe_key": "title:ml embed inclusive and efficient embeddings for a multilingual world",
+      "title": "ML-Embed: Inclusive and Efficient Embeddings for a Multilingual World",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-25T11:54:39.314979+00:00",
+      "sent_at": "2026-11-25T12:01:43.761844+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "T0HjpdCPxU",
+      "dedupe_key": "title:sonicmaster towards controllable all in one music restoration and mastering",
+      "title": "SonicMaster: Towards Controllable All-in-One Music Restoration and Mastering",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-25T11:54:39.314979+00:00",
+      "sent_at": "2026-11-25T12:01:43.761849+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "jfOhTGs5G5",
+      "dedupe_key": "title:towards high fidelity cad generation via llm driven program generation and text based b rep primitive grounding",
+      "title": "Towards High-Fidelity CAD Generation via LLM-Driven Program Generation and Text-Based B-Rep Primitive Grounding",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-25T11:54:39.314979+00:00",
+      "sent_at": "2026-11-25T12:01:43.761854+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "4N4BXVWEWg",
+      "dedupe_key": "title:deco decoupled multimodal diffusion transformer for bimanual dexterous manipulation with a plugin tactile adapter",
+      "title": "DECO: Decoupled Multimodal Diffusion Transformer for Bimanual Dexterous Manipulation with a Plugin Tactile Adapter",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-11-25T11:54:39.314979+00:00",
+      "sent_at": "2026-11-25T12:01:43.761861+00:00"
     }
   ]
 }
