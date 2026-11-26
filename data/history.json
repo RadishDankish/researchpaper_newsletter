@@ -1321,6 +1321,86 @@
       "role": "runner-up",
       "run_id": "2026-11-25T11:54:39.314979+00:00",
       "sent_at": "2026-11-25T12:01:43.761861+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.14778/3796195.3796206",
+      "dedupe_key": "doi:10.14778/3796195.3796206",
+      "title": "Pervasive Annotation Errors Break Text-to-SQL Benchmarks and Leaderboards",
+      "domain": "Data-Centric AI",
+      "role": "pick",
+      "run_id": "2026-11-26T11:43:34.856707+00:00",
+      "sent_at": "2026-11-26T11:49:44.209849+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "8y1qwyFgaj",
+      "dedupe_key": "title:gradient aware scheduling coupling curriculum and staleness for async reinforcement learning",
+      "title": "Gradient-Aware Scheduling: Coupling Curriculum and Staleness for Async Reinforcement Learning",
+      "domain": "Data-Centric AI",
+      "role": "pick",
+      "run_id": "2026-11-26T11:43:34.856707+00:00",
+      "sent_at": "2026-11-26T11:49:44.209898+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Ca0cQbhA0T",
+      "dedupe_key": "title:activeultrafeedback efficient preference data generation using active learning",
+      "title": "ActiveUltraFeedback: Efficient Preference Data Generation using Active Learning",
+      "domain": "Data-Centric AI",
+      "role": "pick",
+      "run_id": "2026-11-26T11:43:34.856707+00:00",
+      "sent_at": "2026-11-26T11:49:44.209909+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Ioj1rlc9f7",
+      "dedupe_key": "title:target oriented pretraining data selection via neuron activated graph",
+      "title": "Target-Oriented Pretraining Data Selection via Neuron-Activated Graph",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-11-26T11:43:34.856707+00:00",
+      "sent_at": "2026-11-26T11:49:44.209917+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1038/s41597-026-06753-y",
+      "dedupe_key": "doi:10.1038/s41597-026-06753-y",
+      "title": "BRISC: Annotated Dataset for Brain Tumor Segmentation and Classification",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-11-26T11:43:34.856707+00:00",
+      "sent_at": "2026-11-26T11:49:44.209927+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Ze7U293Zw4",
+      "dedupe_key": "title:transitive representation learning enhances histopathology annotation",
+      "title": "Transitive Representation Learning Enhances Histopathology Annotation",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-11-26T11:43:34.856707+00:00",
+      "sent_at": "2026-11-26T11:49:44.209934+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "zYeCwBTtVt",
+      "dedupe_key": "title:target agnostic calibration under distribution shift with frequency aware gradient rectification",
+      "title": "Target-Agnostic Calibration under Distribution Shift with Frequency-Aware Gradient Rectification",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-11-26T11:43:34.856707+00:00",
+      "sent_at": "2026-11-26T11:49:44.209942+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1609/aaai.v40i45.41239",
+      "dedupe_key": "doi:10.1609/aaai.v40i45.41239",
+      "title": "MINGLE: VLMs for Semantically Complex Region Detection in Urban Scenes",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-11-26T11:43:34.856707+00:00",
+      "sent_at": "2026-11-26T11:49:44.209948+00:00"
     }
   ]
 }
