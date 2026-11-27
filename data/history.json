@@ -1401,6 +1401,86 @@
       "role": "runner-up",
       "run_id": "2026-11-26T11:43:34.856707+00:00",
       "sent_at": "2026-11-26T11:49:44.209948+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.48550/arXiv.2604.01987",
+      "dedupe_key": "doi:10.48550/arxiv.2604.01987",
+      "title": "Curia-2: Scaling Self-Supervised Learning for Radiology Foundation Models",
+      "domain": "Medical AI and Healthcare",
+      "role": "pick",
+      "run_id": "2026-11-27T11:37:36.457520+00:00",
+      "sent_at": "2026-11-27T11:43:09.328615+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1016/j.media.2026.104352",
+      "dedupe_key": "doi:10.1016/j.media.2026.104352",
+      "title": "Streamline pathology foundation model by cross-magnification distillation",
+      "domain": "Medical AI and Healthcare",
+      "role": "pick",
+      "run_id": "2026-11-27T11:37:36.457520+00:00",
+      "sent_at": "2026-11-27T11:43:09.328638+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1038/s41746-026-02674-7",
+      "dedupe_key": "doi:10.1038/s41746-026-02674-7",
+      "title": "AgentClinic: a multimodal benchmark for tool-using clinical AI agents",
+      "domain": "Medical AI and Healthcare",
+      "role": "pick",
+      "run_id": "2026-11-27T11:37:36.457520+00:00",
+      "sent_at": "2026-11-27T11:43:09.328644+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1016/j.media.2026.104400",
+      "dedupe_key": "doi:10.1016/j.media.2026.104400",
+      "title": "The autoPET3 challenge: Automated lesion segmentation in whole-body PET/CT \u2014 Multitracer multicenter generalization",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-11-27T11:37:36.457520+00:00",
+      "sent_at": "2026-11-27T11:43:09.328649+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Pj1Z7dWm4v",
+      "dedupe_key": "title:benchmarking the scientific mind a pathology derived biomedical vqa benchmark for complex scientific reasoning",
+      "title": "Benchmarking the Scientific Mind: A Pathology-Derived Biomedical VQA Benchmark for Complex Scientific Reasoning",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-11-27T11:37:36.457520+00:00",
+      "sent_at": "2026-11-27T11:43:09.328690+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.48550/arXiv.2603.06681",
+      "dedupe_key": "doi:10.48550/arxiv.2603.06681",
+      "title": "RADAR: A Multimodal Benchmark for 3D Image-Based Radiology Report Review",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-11-27T11:37:36.457520+00:00",
+      "sent_at": "2026-11-27T11:43:09.328695+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1109/tmi.2025.3616598",
+      "dedupe_key": "doi:10.1109/tmi.2025.3616598",
+      "title": "From Gaze to Insight: Bridging Human Visual Attention and Vision Language Model Explanation for Weakly-Supervised Medical Image Segmentation",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-11-27T11:37:36.457520+00:00",
+      "sent_at": "2026-11-27T11:43:09.328699+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.48550/arXiv.2606.20027",
+      "dedupe_key": "doi:10.48550/arxiv.2606.20027",
+      "title": "QG-MIL: A Gated Transformer Aggregator for Domain-Agnostic Multiple Instance Learning in Medical Imaging",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-11-27T11:37:36.457520+00:00",
+      "sent_at": "2026-11-27T11:43:09.328705+00:00"
     }
   ]
 }
