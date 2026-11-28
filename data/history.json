@@ -1481,6 +1481,86 @@
       "role": "runner-up",
       "run_id": "2026-11-27T11:37:36.457520+00:00",
       "sent_at": "2026-11-27T11:43:09.328705+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "JWs8VUevwO",
+      "dedupe_key": "title:scaling laws and architectural frontiers in metagenomic foundation models",
+      "title": "Scaling Laws and Architectural Frontiers in Metagenomic Foundation Models",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "pick",
+      "run_id": "2026-11-28T11:11:26.891896+00:00",
+      "sent_at": "2026-11-28T11:15:46.973771+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1093/bioinformatics/btag129",
+      "dedupe_key": "doi:10.1093/bioinformatics/btag129",
+      "title": "Whole-genome prediction of bacterial pathogenic capacity on novel bacteria using protein language models with PathogenFinder2",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "pick",
+      "run_id": "2026-11-28T11:11:26.891896+00:00",
+      "sent_at": "2026-11-28T11:15:46.973795+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1093/bib/bbaf616",
+      "dedupe_key": "doi:10.1093/bib/bbaf616",
+      "title": "A comprehensive benchmarking of the AlphaFold3 for predicting biomacromolecules and their interactions",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "pick",
+      "run_id": "2026-11-28T11:11:26.891896+00:00",
+      "sent_at": "2026-11-28T11:15:46.973799+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1371/journal.pcbi.1014969",
+      "dedupe_key": "doi:10.1371/journal.pcbi.1014969",
+      "title": "Protein sequence domain annotation using a language model",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-11-28T11:11:26.891896+00:00",
+      "sent_at": "2026-11-28T11:15:46.973803+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1093/bib/bbaf492",
+      "dedupe_key": "doi:10.1093/bib/bbaf492",
+      "title": "Benchmarking large language models for genomic knowledge with GeneTuring",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-11-28T11:11:26.891896+00:00",
+      "sent_at": "2026-11-28T11:15:46.973812+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1093/bib/bbaf723",
+      "dedupe_key": "doi:10.1093/bib/bbaf723",
+      "title": "Advances and challenges in single-cell RNA sequencing data analysis: a comprehensive review",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-11-28T11:11:26.891896+00:00",
+      "sent_at": "2026-11-28T11:15:46.973816+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1093/bioinformatics/btag860",
+      "dedupe_key": "doi:10.1093/bioinformatics/btag860",
+      "title": "NovoTax: sample-specific database construction for prokaryotic mass spectrometry-based proteomics",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-11-28T11:11:26.891896+00:00",
+      "sent_at": "2026-11-28T11:15:46.973820+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "UwPbsFk2Dh",
+      "dedupe_key": "title:hexst hexagonal shifted window transformer for spatial transcriptomics gene expression prediction",
+      "title": "HEXST: Hexagonal Shifted-Window Transformer for Spatial Transcriptomics Gene Expression Prediction",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-11-28T11:11:26.891896+00:00",
+      "sent_at": "2026-11-28T11:15:46.973828+00:00"
     }
   ]
 }
