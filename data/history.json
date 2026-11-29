@@ -1561,6 +1561,86 @@
       "role": "runner-up",
       "run_id": "2026-11-28T11:11:26.891896+00:00",
       "sent_at": "2026-11-28T11:15:46.973828+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "LnNbhU8IcR",
+      "dedupe_key": "title:flowpet physics informed symplectic flow matching for low count pet reconstruction",
+      "title": "FlowPET: Physics-Informed Symplectic Flow Matching for Low-Count PET Reconstruction",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-11-29T11:16:17.665122+00:00",
+      "sent_at": "2026-11-29T11:21:12.539438+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "ronJusfDvK",
+      "dedupe_key": "title:amortized simulation based inference in generalized bayes via neural posterior estimation",
+      "title": "Amortized Simulation-Based Inference in Generalized Bayes via Neural Posterior Estimation",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-11-29T11:16:17.665122+00:00",
+      "sent_at": "2026-11-29T11:21:12.539468+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "6aFl5SegYt",
+      "dedupe_key": "title:physics informed coarsening for multigrid graph neural surrogates",
+      "title": "Physics-Informed Coarsening for Multigrid Graph Neural Surrogates",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-11-29T11:16:17.665122+00:00",
+      "sent_at": "2026-11-29T11:21:12.539477+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "wzaIaOWiLc",
+      "dedupe_key": "title:proximal splitting methods for hybrid differentiable models",
+      "title": "Proximal Splitting Methods for Hybrid Differentiable Models",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-11-29T11:16:17.665122+00:00",
+      "sent_at": "2026-11-29T11:21:12.539485+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "4ohxGjPD5Z",
+      "dedupe_key": "title:semi supervised neural super resolution for mesh based simulations",
+      "title": "Semi-Supervised Neural Super-Resolution for Mesh-Based Simulations",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-11-29T11:16:17.665122+00:00",
+      "sent_at": "2026-11-29T11:21:12.539500+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "M4bE60aa1C",
+      "dedupe_key": "title:tn shap g graph structured tensor network surrogates for shapley values and interactions",
+      "title": "TN-SHAP-G: Graph-Structured Tensor Network Surrogates for Shapley Values and Interactions",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-11-29T11:16:17.665122+00:00",
+      "sent_at": "2026-11-29T11:21:12.539509+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "RtnSbA5AUV",
+      "dedupe_key": "title:structure preserving learning improves geometry generalization in neural pdes",
+      "title": "Structure-Preserving Learning Improves Geometry Generalization in Neural PDEs",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-11-29T11:16:17.665122+00:00",
+      "sent_at": "2026-11-29T11:21:12.539518+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "g7aJFiF0sH",
+      "dedupe_key": "title:neurocnn a neural operator based model for physiological time series",
+      "title": "NeurOCNN: A Neural-Operator-Based Model for Physiological Time Series",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-11-29T11:16:17.665122+00:00",
+      "sent_at": "2026-11-29T11:21:12.539526+00:00"
     }
   ]
 }
