@@ -1641,6 +1641,86 @@
       "role": "runner-up",
       "run_id": "2026-11-29T11:16:17.665122+00:00",
       "sent_at": "2026-11-29T11:21:12.539526+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.18653/2026.emnlp-main.2138",
+      "dedupe_key": "doi:10.18653/2026.emnlp-main.2138",
+      "title": "R2MED: A Benchmark for Reasoning-Driven Medical Retrieval",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2026-11-30T12:42:32.773953+00:00",
+      "sent_at": "2026-11-30T12:48:37.282799+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.18653/2026.emnlp-main.2614",
+      "dedupe_key": "doi:10.18653/2026.emnlp-main.2614",
+      "title": "Graph-of-Skills: Dependency-Aware Structural Retrieval for Massive Agent Skills",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2026-11-30T12:42:32.773953+00:00",
+      "sent_at": "2026-11-30T12:48:37.282822+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3770855.3817478",
+      "dedupe_key": "doi:10.1145/3770855.3817478",
+      "title": "LiveMCPBench: Can Agents Navigate an Ocean of MCP Tools?",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2026-11-30T12:42:32.773953+00:00",
+      "sent_at": "2026-11-30T12:48:37.282828+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.18653/v1/2026.acl-demo.21",
+      "dedupe_key": "doi:10.18653/v1/2026.acl-demo.21",
+      "title": "Rankify: A Comprehensive Python Toolkit for Retrieval, Re-Ranking, and Retrieval-Augmented Generation",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-11-30T12:42:32.773953+00:00",
+      "sent_at": "2026-11-30T12:48:37.282833+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "9AA27en4go",
+      "dedupe_key": "title:difference aware retrieval policies for imitation learning",
+      "title": "Difference-Aware Retrieval Policies for Imitation Learning",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-11-30T12:42:32.773953+00:00",
+      "sent_at": "2026-11-30T12:48:37.282868+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "ymJuBifPUy",
+      "dedupe_key": "title:autometrics approximate human judgments with automatically generated evaluators",
+      "title": "AutoMetrics: Approximate Human Judgments with Automatically Generated Evaluators",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-11-30T12:42:32.773953+00:00",
+      "sent_at": "2026-11-30T12:48:37.282879+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "MMGRlDnhtI",
+      "dedupe_key": "title:search arena analyzing search augmented llms",
+      "title": "Search Arena: Analyzing Search-Augmented LLMs",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-11-30T12:42:32.773953+00:00",
+      "sent_at": "2026-11-30T12:48:37.282887+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "PzIc2TxhwN",
+      "dedupe_key": "title:seek cad a self refined generative modeling for 3d parametric cad using local inference via deepseek",
+      "title": "Seek-CAD: A Self-refined Generative Modeling for 3D Parametric CAD Using Local Inference via DeepSeek",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-11-30T12:42:32.773953+00:00",
+      "sent_at": "2026-11-30T12:48:37.282898+00:00"
     }
   ]
 }
