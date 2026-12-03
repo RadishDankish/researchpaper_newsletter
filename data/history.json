@@ -1801,6 +1801,86 @@
       "role": "runner-up",
       "run_id": "2026-12-01T20:11:35.842074+00:00",
       "sent_at": "2026-12-01T20:21:08.979018+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1609/aaai.v40i41.40814",
+      "dedupe_key": "doi:10.1609/aaai.v40i41.40814",
+      "title": "Lost in Benchmarks? Rethinking Large Language Model Benchmarking with Item Response Theory",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-12-03T01:22:08.921285+00:00",
+      "sent_at": "2026-12-03T01:26:55.647169+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "qvjszj58jT",
+      "dedupe_key": "title:mmbench live a continuously evolving benchmark for multimodal models",
+      "title": "MMBench-Live: A Continuously Evolving Benchmark for Multimodal Models",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-12-03T01:22:08.921285+00:00",
+      "sent_at": "2026-12-03T01:26:55.647211+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Ygg3KJPeT6",
+      "dedupe_key": "title:docval validated chain of thought distillation for grounded document vqa",
+      "title": "DocVAL: Validated Chain-of-Thought Distillation for Grounded Document VQA",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-12-03T01:22:08.921285+00:00",
+      "sent_at": "2026-12-03T01:26:55.647220+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "lhLgdoemEJ",
+      "dedupe_key": "title:vlogreward learning multi dimensional evaluation for vlog editing",
+      "title": "VlogReward: Learning Multi-Dimensional Evaluation for Vlog Editing",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-03T01:22:08.921285+00:00",
+      "sent_at": "2026-12-03T01:26:55.647228+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "uiyDqAVhr9",
+      "dedupe_key": "title:mmclima a framework for multimodal climate science data and evaluation",
+      "title": "MMClima: A Framework for Multimodal Climate Science Data and Evaluation",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-03T01:22:08.921285+00:00",
+      "sent_at": "2026-12-03T01:26:55.647241+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "IQ8xF6eMuZ",
+      "dedupe_key": "title:orloopbench solver in the loop benchmarks for self correction and behavioral rationality in operations research",
+      "title": "ORLoopBench: Solver-in-the-Loop Benchmarks for Self-Correction and Behavioral Rationality in Operations Research",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-03T01:22:08.921285+00:00",
+      "sent_at": "2026-12-03T01:26:55.647251+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "0pyFbZSfbT",
+      "dedupe_key": "title:swe fficiency can language models optimize real world repositories on real workloads",
+      "title": "SWE-fficiency: Can Language Models Optimize Real-World Repositories on Real Workloads?",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-03T01:22:08.921285+00:00",
+      "sent_at": "2026-12-03T01:26:55.647260+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "9zXUOLxbcL",
+      "dedupe_key": "title:chb a diagnostic toolkit for hardness aware clustering evaluation",
+      "title": "CHB: A Diagnostic Toolkit for Hardness-Aware Clustering Evaluation",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-03T01:22:08.921285+00:00",
+      "sent_at": "2026-12-03T01:26:55.647270+00:00"
     }
   ]
 }
