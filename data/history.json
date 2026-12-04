@@ -1881,6 +1881,86 @@
       "role": "runner-up",
       "run_id": "2026-12-03T01:22:08.921285+00:00",
       "sent_at": "2026-12-03T01:26:55.647270+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "KJq0iScNM6",
+      "dedupe_key": "title:let the prototype guide you robust aggregation of sparse multi class annotations via annotator prototype learning",
+      "title": "Let the Prototype Guide You: Robust Aggregation of Sparse Multi-Class Annotations via Annotator Prototype Learning",
+      "domain": "Data-Centric AI",
+      "role": "pick",
+      "run_id": "2026-12-04T03:45:32.470830+00:00",
+      "sent_at": "2026-12-04T03:51:10.135586+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "TFhUQ6uFCP",
+      "dedupe_key": "title:rucl stratified rubric based curriculum learning for multimodal large language model reasoning",
+      "title": "RuCL: Stratified Rubric-Based Curriculum Learning for Multimodal Large Language Model Reasoning",
+      "domain": "Data-Centric AI",
+      "role": "pick",
+      "run_id": "2026-12-04T03:45:32.470830+00:00",
+      "sent_at": "2026-12-04T03:51:10.135617+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "woBaLURRlx",
+      "dedupe_key": "title:rethinking loss reweighting for imbalance learning as an inverse problem a neural collapse point of view",
+      "title": "Rethinking Loss Reweighting for Imbalance Learning as an Inverse Problem: A Neural Collapse Point of View",
+      "domain": "Data-Centric AI",
+      "role": "pick",
+      "run_id": "2026-12-04T03:45:32.470830+00:00",
+      "sent_at": "2026-12-04T03:51:10.135626+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Z3WwECYvgL",
+      "dedupe_key": "title:ma 3 s model agnostic active annotation strategy for crowdsourcing",
+      "title": "MA$^3$S: Model-Agnostic Active Annotation Strategy for Crowdsourcing",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-04T03:45:32.470830+00:00",
+      "sent_at": "2026-12-04T03:51:10.135633+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "uyjhZkN9ZA",
+      "dedupe_key": "title:optimal attention temperature improves the robustness of in context learning under distribution shift in high dimensions",
+      "title": "Optimal Attention Temperature Improves the Robustness of In-Context Learning under Distribution Shift in High Dimensions",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-04T03:45:32.470830+00:00",
+      "sent_at": "2026-12-04T03:51:10.135645+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "XIvx32C4IM",
+      "dedupe_key": "title:risk bounded distribution reconstruction stable statistic calibration for long tailed recognition",
+      "title": "Risk-Bounded Distribution Reconstruction: Stable Statistic Calibration for Long-Tailed Recognition",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-04T03:45:32.470830+00:00",
+      "sent_at": "2026-12-04T03:51:10.135652+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "NezhkAYLK8",
+      "dedupe_key": "title:words towards explainability caption label free learning via dual loop agentic time series captioning",
+      "title": "Words Towards Explainability: Caption Label-Free Learning via Dual Loop Agentic Time Series Captioning",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-04T03:45:32.470830+00:00",
+      "sent_at": "2026-12-04T03:51:10.135659+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "FbRUcbzRUE",
+      "dedupe_key": "title:beyond detection a structure aware framework for scene text tracking",
+      "title": "Beyond Detection: A Structure-Aware Framework for Scene Text Tracking",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-04T03:45:32.470830+00:00",
+      "sent_at": "2026-12-04T03:51:10.135665+00:00"
     }
   ]
 }
