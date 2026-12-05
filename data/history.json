@@ -1961,6 +1961,86 @@
       "role": "runner-up",
       "run_id": "2026-12-04T03:45:32.470830+00:00",
       "sent_at": "2026-12-04T03:51:10.135665+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "cX3r7kAqr1",
+      "dedupe_key": "title:structured multi modal graph disentanglement for psychiatric diagnosis",
+      "title": "Structured Multi-modal Graph Disentanglement for Psychiatric Diagnosis",
+      "domain": "Medical AI and Healthcare",
+      "role": "pick",
+      "run_id": "2026-12-05T11:22:08.939556+00:00",
+      "sent_at": "2026-12-05T11:28:41.601331+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "rEzGzILnVC",
+      "dedupe_key": "title:beyond accuracy latent perturbations for cognitive aware diagnosis",
+      "title": "Beyond Accuracy: Latent Perturbations for Cognitive-Aware Diagnosis",
+      "domain": "Medical AI and Healthcare",
+      "role": "pick",
+      "run_id": "2026-12-05T11:22:08.939556+00:00",
+      "sent_at": "2026-12-05T11:28:41.601356+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "C6ZTjSXbz7",
+      "dedupe_key": "title:a machine learned comorbidity index",
+      "title": "A Machine-Learned Comorbidity Index",
+      "domain": "Medical AI and Healthcare",
+      "role": "pick",
+      "run_id": "2026-12-05T11:22:08.939556+00:00",
+      "sent_at": "2026-12-05T11:28:41.601362+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "MyorUlHKVc",
+      "dedupe_key": "title:seizure semiology suite s 3 a clinically multimodal dataset benchmark and models for seizure semiology understanding",
+      "title": "Seizure-Semiology-Suite($S^3$): A Clinically Multimodal Dataset, Benchmark, and Models for Seizure Semiology Understanding",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-05T11:22:08.939556+00:00",
+      "sent_at": "2026-12-05T11:28:41.601370+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "7GSLP4hqUO",
+      "dedupe_key": "title:rector masked region channel temporal modeling for affective and cognitive representation learning",
+      "title": "RECTOR: Masked Region-Channel-Temporal Modeling for Affective and Cognitive Representation Learning",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-05T11:22:08.939556+00:00",
+      "sent_at": "2026-12-05T11:28:41.601381+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "3vhn9kVVY5",
+      "dedupe_key": "title:quantifying the generalization gap in seizure detection a large scale empirical benchmark via the szcore challenge",
+      "title": "Quantifying the Generalization Gap in Seizure Detection: A Large-Scale Empirical Benchmark via the SzCORE Challenge",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-05T11:22:08.939556+00:00",
+      "sent_at": "2026-12-05T11:28:41.601387+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "YzlscRoNUj",
+      "dedupe_key": "title:how should transformers encode numeric values in electronic health records",
+      "title": "How Should Transformers Encode Numeric Values in Electronic Health Records?",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-05T11:22:08.939556+00:00",
+      "sent_at": "2026-12-05T11:28:41.601393+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "KPsrOYaU79",
+      "dedupe_key": "title:salus strategic diagnostic testing for complex diagnosis via multi agent reinforcement learning",
+      "title": "Salus: Strategic Diagnostic Testing for Complex Diagnosis via Multi-Agent Reinforcement Learning",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-05T11:22:08.939556+00:00",
+      "sent_at": "2026-12-05T11:28:41.601400+00:00"
     }
   ]
 }
