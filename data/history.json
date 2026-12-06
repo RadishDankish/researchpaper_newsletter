@@ -2041,6 +2041,86 @@
       "role": "runner-up",
       "run_id": "2026-12-05T11:22:08.939556+00:00",
       "sent_at": "2026-12-05T11:28:41.601400+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1093/bioinformatics/btag055",
+      "dedupe_key": "doi:10.1093/bioinformatics/btag055",
+      "title": "UCell and pyUCell: single-cell gene signature scoring for R and Python",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "pick",
+      "run_id": "2026-12-06T11:13:43.968235+00:00",
+      "sent_at": "2026-12-06T11:18:55.801301+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1093/bioinformatics/btaf188",
+      "dedupe_key": "doi:10.1093/bioinformatics/btaf188",
+      "title": "DNABERT-S: pioneering species differentiation with species-aware DNA embeddings",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "pick",
+      "run_id": "2026-12-06T11:13:43.968235+00:00",
+      "sent_at": "2026-12-06T11:18:55.801323+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1093/bioinformatics/btaf348",
+      "dedupe_key": "doi:10.1093/bioinformatics/btaf348",
+      "title": "ProtMamba: a homology-aware but alignment-free protein state space model",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "pick",
+      "run_id": "2026-12-06T11:13:43.968235+00:00",
+      "sent_at": "2026-12-06T11:18:55.801327+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "bWLfplRNzt",
+      "dedupe_key": "title:protdbench a unified benchmark of protein binder design and evaluation",
+      "title": "ProtDBench: A Unified Benchmark of Protein Binder Design and Evaluation",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-12-06T11:13:43.968235+00:00",
+      "sent_at": "2026-12-06T11:18:55.801363+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "lK82jpa8jr",
+      "dedupe_key": "title:heist a graph foundation model for spatial transcriptomics and proteomics data",
+      "title": "HEIST: A Graph Foundation Model for Spatial Transcriptomics and Proteomics Data",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-12-06T11:13:43.968235+00:00",
+      "sent_at": "2026-12-06T11:18:55.801375+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "24QX6XpvSL",
+      "dedupe_key": "title:histopathology genomics multi modal structural representation learning for data efficient precision oncology",
+      "title": "Histopathology-Genomics Multi-modal Structural Representation Learning for Data-Efficient Precision Oncology",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-12-06T11:13:43.968235+00:00",
+      "sent_at": "2026-12-06T11:18:55.801383+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "wJn4WbvSpK",
+      "dedupe_key": "title:capsul a comprehensive human protein benchmark for subcellular localization",
+      "title": "CAPSUL: A Comprehensive Human Protein Benchmark for Subcellular Localization",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-12-06T11:13:43.968235+00:00",
+      "sent_at": "2026-12-06T11:18:55.801388+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "UoYdZQIZWj",
+      "dedupe_key": "title:kgot unified knowledge graph and optimal transport pseudo labeling for molecule protein interaction prediction",
+      "title": "KGOT: Unified Knowledge Graph and Optimal Transport Pseudo-Labeling for Molecule-Protein Interaction Prediction",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-12-06T11:13:43.968235+00:00",
+      "sent_at": "2026-12-06T11:18:55.801396+00:00"
     }
   ]
 }
