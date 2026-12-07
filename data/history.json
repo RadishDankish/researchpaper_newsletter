@@ -2121,6 +2121,86 @@
       "role": "runner-up",
       "run_id": "2026-12-06T11:13:43.968235+00:00",
       "sent_at": "2026-12-06T11:18:55.801396+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "VwCyRQJ51H",
+      "dedupe_key": "title:on the bayes inconsistency of disagreement discrepancy surrogates",
+      "title": "On the Bayes Inconsistency of Disagreement Discrepancy Surrogates",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-12-07T12:26:31.304417+00:00",
+      "sent_at": "2026-12-07T12:33:25.015203+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1137/25m1766723",
+      "dedupe_key": "doi:10.1137/25m1766723",
+      "title": "Enhancing Fourier Neural Operators with Local Spatial Features",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-12-07T12:26:31.304417+00:00",
+      "sent_at": "2026-12-07T12:33:25.015228+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "VURgLSSeQi",
+      "dedupe_key": "title:generative neural operators through diffusion last layer",
+      "title": "Generative Neural Operators through Diffusion Last Layer",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-12-07T12:26:31.304417+00:00",
+      "sent_at": "2026-12-07T12:33:25.015235+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "xhZP2hihUq",
+      "dedupe_key": "title:physics informed residual flows",
+      "title": "Physics-Informed Residual Flows",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-07T12:26:31.304417+00:00",
+      "sent_at": "2026-12-07T12:33:25.015241+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "TPpUKH8fuQ",
+      "dedupe_key": "title:flowers a warp drive for neural pde solvers",
+      "title": "Flowers: A Warp Drive for Neural PDE Solvers",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-07T12:26:31.304417+00:00",
+      "sent_at": "2026-12-07T12:33:25.015252+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Wiwfiew7Y4",
+      "dedupe_key": "title:stflow data coupled flow matching for geometric trajectory simulation",
+      "title": "STFlow: Data-Coupled Flow Matching for Geometric Trajectory Simulation",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-07T12:26:31.304417+00:00",
+      "sent_at": "2026-12-07T12:33:25.015257+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "ySwE6xymYR",
+      "dedupe_key": "title:neural hss hierarchical semi separable neural pde solver",
+      "title": "Neural-HSS: Hierarchical Semi-Separable Neural PDE Solver",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-07T12:26:31.304417+00:00",
+      "sent_at": "2026-12-07T12:33:25.015262+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "t6dA9c3SlJ",
+      "dedupe_key": "title:physics informed distillation of diffusion models for pde constrained generation",
+      "title": "Physics-Informed Distillation of Diffusion Models for PDE-Constrained Generation",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-07T12:26:31.304417+00:00",
+      "sent_at": "2026-12-07T12:33:25.015268+00:00"
     }
   ]
 }
