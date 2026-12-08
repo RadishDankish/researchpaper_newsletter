@@ -2201,6 +2201,86 @@
       "role": "runner-up",
       "run_id": "2026-12-07T12:26:31.304417+00:00",
       "sent_at": "2026-12-07T12:33:25.015268+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Rl2uQlCoQX",
+      "dedupe_key": "title:speed bench a unified and diverse benchmark for speculative decoding",
+      "title": "SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "pick",
+      "run_id": "2026-12-08T13:49:43.266382+00:00",
+      "sent_at": "2026-12-08T13:56:01.072491+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "bSLIDztFwx",
+      "dedupe_key": "title:opportunistic expert activation batch aware expert routing for faster decode without retraining",
+      "title": "Opportunistic Expert Activation: Batch-Aware Expert Routing for Faster Decode Without Retraining",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "pick",
+      "run_id": "2026-12-08T13:49:43.266382+00:00",
+      "sent_at": "2026-12-08T13:56:01.072518+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "1fGD4sKs8j",
+      "dedupe_key": "title:semantic integrity matters benchmarking and preserving high density reasoning in kv cache compression",
+      "title": "Semantic Integrity Matters: Benchmarking and Preserving High-Density Reasoning in KV Cache Compression",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "pick",
+      "run_id": "2026-12-08T13:49:43.266382+00:00",
+      "sent_at": "2026-12-08T13:56:01.072526+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "W70w5JCzdq",
+      "dedupe_key": "title:distac conditioning task vectors via distillation for robust model merging",
+      "title": "DisTaC: Conditioning Task Vectors via Distillation for Robust Model Merging",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-08T13:49:43.266382+00:00",
+      "sent_at": "2026-12-08T13:56:01.072533+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.52202/085713-2038",
+      "dedupe_key": "doi:10.52202/085713-2038",
+      "title": "R-KV: Redundancy-aware KV Cache Compression for Reasoning Models",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-08T13:49:43.266382+00:00",
+      "sent_at": "2026-12-08T13:56:01.072543+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "ytlRCCl7Pf",
+      "dedupe_key": "title:sketch based low rank model merging with shared circulant transforms",
+      "title": "Sketch-Based Low-Rank Model Merging with Shared Circulant Transforms",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-08T13:49:43.266382+00:00",
+      "sent_at": "2026-12-08T13:56:01.072549+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "dspqiZrVPK",
+      "dedupe_key": "title:unified time series explanations via amortized optimization and instance level multi expert knowledge distillation",
+      "title": "Unified Time Series Explanations via Amortized Optimization and Instance-level Multi-Expert Knowledge Distillation",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-08T13:49:43.266382+00:00",
+      "sent_at": "2026-12-08T13:56:01.072557+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "OJT8L0dk2Q",
+      "dedupe_key": "title:impquant fine grained importance aware quantization for large vision language models",
+      "title": "ImpQuant: Fine-Grained Importance-Aware Quantization for Large Vision-Language Models",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-08T13:49:43.266382+00:00",
+      "sent_at": "2026-12-08T13:56:01.072566+00:00"
     }
   ]
 }
