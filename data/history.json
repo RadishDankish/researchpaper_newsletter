@@ -2281,6 +2281,86 @@
       "role": "runner-up",
       "run_id": "2026-12-08T13:49:43.266382+00:00",
       "sent_at": "2026-12-08T13:56:01.072566+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "eUGoqrZ6Ea",
+      "dedupe_key": "title:self improving vision language action models with data generation via residual rl",
+      "title": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
+      "domain": "Multimodal and Document AI",
+      "role": "pick",
+      "run_id": "2026-12-09T15:46:38.986658+00:00",
+      "sent_at": "2026-12-09T15:56:36.376572+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "kt51kZH4aG",
+      "dedupe_key": "title:x vla soft prompted transformer as scalable cross embodiment vision language action model",
+      "title": "X-VLA: Soft-Prompted Transformer as Scalable Cross-Embodiment Vision-Language-Action Model",
+      "domain": "Multimodal and Document AI",
+      "role": "pick",
+      "run_id": "2026-12-09T15:46:38.986658+00:00",
+      "sent_at": "2026-12-09T15:56:36.376603+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "ARHCFvgx6G",
+      "dedupe_key": "title:videozoomer reinforcement learned temporal focusing for long video reasoning",
+      "title": "VideoZoomer: Reinforcement-Learned Temporal Focusing for Long Video Reasoning",
+      "domain": "Multimodal and Document AI",
+      "role": "pick",
+      "run_id": "2026-12-09T15:46:38.986658+00:00",
+      "sent_at": "2026-12-09T15:56:36.376609+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3746027.3754950",
+      "dedupe_key": "doi:10.1145/3746027.3754950",
+      "title": "RemoteSAM: Towards Segment Anything for Earth Observation",
+      "domain": "Multimodal and Document AI",
+      "role": "runner-up",
+      "run_id": "2026-12-09T15:46:38.986658+00:00",
+      "sent_at": "2026-12-09T15:56:36.376613+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "e4FqU4SyHL",
+      "dedupe_key": "title:game rl synthesizing multimodal verifiable game data to boost vlms general reasoning",
+      "title": "Game-RL: Synthesizing Multimodal Verifiable Game Data to Boost VLMs' General Reasoning",
+      "domain": "Multimodal and Document AI",
+      "role": "runner-up",
+      "run_id": "2026-12-09T15:46:38.986658+00:00",
+      "sent_at": "2026-12-09T15:56:36.376626+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3767308.3835627",
+      "dedupe_key": "doi:10.1145/3767308.3835627",
+      "title": "EmoBench-M: Benchmarking Emotional Intelligence for Multimodal Large Language Models",
+      "domain": "Multimodal and Document AI",
+      "role": "runner-up",
+      "run_id": "2026-12-09T15:46:38.986658+00:00",
+      "sent_at": "2026-12-09T15:56:36.376629+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "lJ7zecny2e",
+      "dedupe_key": "title:towards faithful reasoning in remote sensing a perceptually grounded geospatial chain of thought for vision language models",
+      "title": "Towards Faithful Reasoning in Remote Sensing: A Perceptually-Grounded GeoSpatial Chain-of-Thought for Vision-Language Models",
+      "domain": "Multimodal and Document AI",
+      "role": "runner-up",
+      "run_id": "2026-12-09T15:46:38.986658+00:00",
+      "sent_at": "2026-12-09T15:56:36.376636+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1109/iccv51701.2025.01642",
+      "dedupe_key": "doi:10.1109/iccv51701.2025.01642",
+      "title": "MC-Bench: A Benchmark for Multi-Context Visual Grounding in the Era of MLLMs",
+      "domain": "Multimodal and Document AI",
+      "role": "runner-up",
+      "run_id": "2026-12-09T15:46:38.986658+00:00",
+      "sent_at": "2026-12-09T15:56:36.376641+00:00"
     }
   ]
 }
