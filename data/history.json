@@ -2361,6 +2361,86 @@
       "role": "runner-up",
       "run_id": "2026-12-09T15:46:38.986658+00:00",
       "sent_at": "2026-12-09T15:56:36.376641+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "msJgEkjwh5",
+      "dedupe_key": "title:codebrain bridging decoupled tokenizer and multi scale architecture for eeg foundation model",
+      "title": "CodeBrain: Bridging Decoupled Tokenizer and Multi-Scale Architecture for EEG Foundation Model",
+      "domain": "Neuroscience and Neural Data",
+      "role": "pick",
+      "run_id": "2026-12-10T17:31:05.317610+00:00",
+      "sent_at": "2026-12-10T17:36:13.469347+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "mEw4lhAn0F",
+      "dedupe_key": "title:omnimouse scaling properties of multi modal multi task brain models on 150b neural tokens",
+      "title": "OmniMouse: Scaling properties of multi-modal, multi-task Brain Models on 150B Neural Tokens",
+      "domain": "Neuroscience and Neural Data",
+      "role": "pick",
+      "run_id": "2026-12-10T17:31:05.317610+00:00",
+      "sent_at": "2026-12-10T17:36:13.469371+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "OrviwFWcN4",
+      "dedupe_key": "title:language model circuits are sparse in the neuron basis",
+      "title": "Language Model Circuits Are Sparse in the Neuron Basis",
+      "domain": "Neuroscience and Neural Data",
+      "role": "pick",
+      "run_id": "2026-12-10T17:31:05.317610+00:00",
+      "sent_at": "2026-12-10T17:36:13.469378+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "v0AkeYfQGq",
+      "dedupe_key": "title:teformer structured bidirectional temporal enhancement modeling in spiking transformers",
+      "title": "TEFormer: Structured Bidirectional Temporal Enhancement Modeling in Spiking Transformers",
+      "domain": "Neuroscience and Neural Data",
+      "role": "runner-up",
+      "run_id": "2026-12-10T17:31:05.317610+00:00",
+      "sent_at": "2026-12-10T17:36:13.469386+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "n3Rj1wRtlE",
+      "dedupe_key": "title:spikeclr self supervised contrastive learning for visual representations with spiking neural networks",
+      "title": "SpikeCLR: Self-Supervised Contrastive Learning for Visual Representations with Spiking Neural Networks",
+      "domain": "Neuroscience and Neural Data",
+      "role": "runner-up",
+      "run_id": "2026-12-10T17:31:05.317610+00:00",
+      "sent_at": "2026-12-10T17:36:13.469398+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "MliujooUya",
+      "dedupe_key": "title:unisparse combining weight pruning and spike sparsification in spiking neural networks",
+      "title": "UniSparse: Combining Weight Pruning and Spike Sparsification in Spiking Neural Networks",
+      "domain": "Neuroscience and Neural Data",
+      "role": "runner-up",
+      "run_id": "2026-12-10T17:31:05.317610+00:00",
+      "sent_at": "2026-12-10T17:36:13.469404+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Rc8th2rXXe",
+      "dedupe_key": "title:omni fmri a universal atlas free fmri foundation model",
+      "title": "Omni-fMRI: A Universal Atlas-Free fMRI Foundation Model",
+      "domain": "Neuroscience and Neural Data",
+      "role": "runner-up",
+      "run_id": "2026-12-10T17:31:05.317610+00:00",
+      "sent_at": "2026-12-10T17:36:13.469411+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "8OgJ2uhiu8",
+      "dedupe_key": "title:assembling the mind s mosaic towards eeg semantic intent decoding",
+      "title": "Assembling the Mind's Mosaic: Towards EEG Semantic Intent Decoding",
+      "domain": "Neuroscience and Neural Data",
+      "role": "runner-up",
+      "run_id": "2026-12-10T17:31:05.317610+00:00",
+      "sent_at": "2026-12-10T17:36:13.469420+00:00"
     }
   ]
 }
