@@ -2441,6 +2441,86 @@
       "role": "runner-up",
       "run_id": "2026-12-10T17:31:05.317610+00:00",
       "sent_at": "2026-12-10T17:36:13.469420+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "DgnsohAUMn",
+      "dedupe_key": "title:panda a pretrained forecast model for chaotic dynamics",
+      "title": "Panda: A pretrained forecast model for chaotic dynamics",
+      "domain": "Time Series and Forecasting",
+      "role": "pick",
+      "run_id": "2026-12-11T18:53:58.282097+00:00",
+      "sent_at": "2026-12-11T18:59:16.398377+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "zPv46YKv3w",
+      "dedupe_key": "title:owl geometry aware spatial reasoning for audio large language models",
+      "title": "OWL : Geometry-Aware Spatial Reasoning for Audio Large Language Models",
+      "domain": "Time Series and Forecasting",
+      "role": "pick",
+      "run_id": "2026-12-11T18:53:58.282097+00:00",
+      "sent_at": "2026-12-11T18:59:16.398406+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3711896.3737442",
+      "dedupe_key": "doi:10.1145/3711896.3737442",
+      "title": "TSFM-Bench: A Comprehensive and Unified Benchmark of Foundation Models for Time Series Forecasting",
+      "domain": "Time Series and Forecasting",
+      "role": "pick",
+      "run_id": "2026-12-11T18:53:58.282097+00:00",
+      "sent_at": "2026-12-11T18:59:16.398411+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3770855.3818823",
+      "dedupe_key": "doi:10.1145/3770855.3818823",
+      "title": "Benchmarking Multimodal LLMs on Recognition and Understanding over Chemical Tables",
+      "domain": "Time Series and Forecasting",
+      "role": "runner-up",
+      "run_id": "2026-12-11T18:53:58.282097+00:00",
+      "sent_at": "2026-12-11T18:59:16.398414+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3770855.3817493",
+      "dedupe_key": "doi:10.1145/3770855.3817493",
+      "title": "AFABench: A Generic Framework for Benchmarking Active Feature Acquisition",
+      "domain": "Time Series and Forecasting",
+      "role": "runner-up",
+      "run_id": "2026-12-11T18:53:58.282097+00:00",
+      "sent_at": "2026-12-11T18:59:16.398422+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "NOHlqCnYot",
+      "dedupe_key": "title:overcoming the modality gap in context aided forecasting",
+      "title": "Overcoming the Modality Gap in Context-Aided Forecasting",
+      "domain": "Time Series and Forecasting",
+      "role": "runner-up",
+      "run_id": "2026-12-11T18:53:58.282097+00:00",
+      "sent_at": "2026-12-11T18:59:16.398428+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "qj4EnIvNU4",
+      "dedupe_key": "title:hearts benchmarking llm reasoning on health time series",
+      "title": "HEARTS: Benchmarking LLM Reasoning on Health Time Series",
+      "domain": "Time Series and Forecasting",
+      "role": "runner-up",
+      "run_id": "2026-12-11T18:53:58.282097+00:00",
+      "sent_at": "2026-12-11T18:59:16.398432+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "ti6RAEh2ep",
+      "dedupe_key": "title:tsllm augmenting llms for general time series understanding and prediction",
+      "title": "TsLLM: Augmenting LLMs for General Time Series Understanding and Prediction",
+      "domain": "Time Series and Forecasting",
+      "role": "runner-up",
+      "run_id": "2026-12-11T18:53:58.282097+00:00",
+      "sent_at": "2026-12-11T18:59:16.398439+00:00"
     }
   ]
 }
