@@ -2521,6 +2521,86 @@
       "role": "runner-up",
       "run_id": "2026-12-11T18:53:58.282097+00:00",
       "sent_at": "2026-12-11T18:59:16.398439+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1609/aaai.v40i42.40880",
+      "dedupe_key": "doi:10.1609/aaai.v40i42.40880",
+      "title": "IS-Bench: Evaluating Interactive Safety of VLM-Driven Embodied Agents in Daily Household Tasks",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-12-12T17:33:43.737711+00:00",
+      "sent_at": "2026-12-12T17:38:46.915462+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "KHzFTDx20C",
+      "dedupe_key": "title:how2everything mining the web for how to procedures to evaluate and improve llms",
+      "title": "How2Everything: Mining the Web for How-to Procedures to Evaluate and Improve LLMs",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-12-12T17:33:43.737711+00:00",
+      "sent_at": "2026-12-12T17:38:46.915508+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "O7HYkWVMCW",
+      "dedupe_key": "title:breaking dual bottlenecks evolving unified multimodal models into self adaptive interleaved visual reasoners",
+      "title": "Breaking Dual Bottlenecks: Evolving Unified Multimodal Models into Self-Adaptive Interleaved Visual Reasoners",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-12-12T17:33:43.737711+00:00",
+      "sent_at": "2026-12-12T17:38:46.915521+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "1dWG9PJSVp",
+      "dedupe_key": "title:flatlab a unified methodology framework and simulation based benchmark for robotic manipulation of flat objects",
+      "title": "FlatLab: A Unified Methodology Framework and Simulation-Based Benchmark for Robotic Manipulation of Flat Objects",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-12T17:33:43.737711+00:00",
+      "sent_at": "2026-12-12T17:38:46.915532+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "vaApZm6MKM",
+      "dedupe_key": "title:conditional coverage diagnostics for conformal prediction",
+      "title": "Conditional Coverage Diagnostics for Conformal Prediction",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-12T17:33:43.737711+00:00",
+      "sent_at": "2026-12-12T17:38:46.915545+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "5RQPAHUtCO",
+      "dedupe_key": "title:a geometric analysis of small sized language model hallucinations",
+      "title": "A Geometric Analysis of Small-sized Language Model Hallucinations",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-12T17:33:43.737711+00:00",
+      "sent_at": "2026-12-12T17:38:46.915552+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "XjSd2CtV20",
+      "dedupe_key": "title:vcg bench towards a unified visual centric benchmark for structured generation and editing",
+      "title": "VCG-Bench: Towards A Unified Visual-Centric Benchmark for Structured Generation and Editing",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-12T17:33:43.737711+00:00",
+      "sent_at": "2026-12-12T17:38:46.915560+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "CMeeyJzWZ5",
+      "dedupe_key": "title:osm billion level open street map dataset for city wide experiments",
+      "title": "OSM+: Billion-Level Open Street Map Dataset for City-wide Experiments",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-12T17:33:43.737711+00:00",
+      "sent_at": "2026-12-12T17:38:46.915569+00:00"
     }
   ]
 }
