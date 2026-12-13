@@ -2601,6 +2601,86 @@
       "role": "runner-up",
       "run_id": "2026-12-12T17:33:43.737711+00:00",
       "sent_at": "2026-12-12T17:38:46.915569+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3770855.3817477",
+      "dedupe_key": "doi:10.1145/3770855.3817477",
+      "title": "FORGE: Forming Semantic Identifiers for Generative Retrieval in Industrial Datasets",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2026-12-13T16:53:18.576265+00:00",
+      "sent_at": "2026-12-13T16:58:25.775201+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3726302.3730340",
+      "dedupe_key": "doi:10.1145/3726302.3730340",
+      "title": "LexRAG: Benchmarking Retrieval-Augmented Generation in Multi-Turn Legal Consultation Conversation",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2026-12-13T16:53:18.576265+00:00",
+      "sent_at": "2026-12-13T16:58:25.775226+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3774905.3795734",
+      "dedupe_key": "doi:10.1145/3774905.3795734",
+      "title": "SCORE: Story Coherence and Retrieval Enhancement for AI Narratives",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2026-12-13T16:53:18.576265+00:00",
+      "sent_at": "2026-12-13T16:58:25.775230+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "s2s5xGQCKM",
+      "dedupe_key": "title:generating directed graphs with dual attention and asymmetric encoding",
+      "title": "Generating Directed Graphs with Dual Attention and Asymmetric Encoding",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-12-13T16:53:18.576265+00:00",
+      "sent_at": "2026-12-13T16:58:25.775261+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Dp1RM3gPg8",
+      "dedupe_key": "title:fast proteome scale protein interaction retrieval via residue level factorization",
+      "title": "Fast Proteome-Scale Protein Interaction Retrieval via Residue-Level Factorization",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-12-13T16:53:18.576265+00:00",
+      "sent_at": "2026-12-13T16:58:25.775275+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "ULMWcNduE3",
+      "dedupe_key": "title:synthesizing high quality visual question answering from medical documents with generator verifier lmms",
+      "title": "Synthesizing High-Quality Visual Question Answering from Medical Documents with Generator-Verifier LMMs",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-12-13T16:53:18.576265+00:00",
+      "sent_at": "2026-12-13T16:58:25.775284+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "vNEY32I8Y8",
+      "dedupe_key": "title:lightretriever a llm based text retrieval architecture with extremely faster query inference",
+      "title": "LightRetriever: A LLM-based Text Retrieval Architecture with Extremely Faster Query Inference",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-12-13T16:53:18.576265+00:00",
+      "sent_at": "2026-12-13T16:58:25.775291+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "GLELajHnCo",
+      "dedupe_key": "title:gaprune gradient alignment pruning for domain aware embeddings",
+      "title": "GAPrune: Gradient-Alignment Pruning for Domain-Aware Embeddings",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-12-13T16:53:18.576265+00:00",
+      "sent_at": "2026-12-13T16:58:25.775299+00:00"
     }
   ]
 }
