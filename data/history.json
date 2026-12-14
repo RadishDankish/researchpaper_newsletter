@@ -2681,6 +2681,86 @@
       "role": "runner-up",
       "run_id": "2026-12-13T16:53:18.576265+00:00",
       "sent_at": "2026-12-13T16:58:25.775299+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "DRqjMnDQGq",
+      "dedupe_key": "title:rlve scaling up reinforcement learning for language models with adaptive verifiable environments",
+      "title": "RLVE: Scaling Up Reinforcement Learning for Language Models with Adaptive Verifiable Environments",
+      "domain": "Agents and Tool Use",
+      "role": "pick",
+      "run_id": "2026-12-14T18:15:06.442504+00:00",
+      "sent_at": "2026-12-14T18:21:10.319770+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.15607/rss.2026.xxii.096",
+      "dedupe_key": "doi:10.15607/rss.2026.xxii.096",
+      "title": "RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies",
+      "domain": "Agents and Tool Use",
+      "role": "pick",
+      "run_id": "2026-12-14T18:15:06.442504+00:00",
+      "sent_at": "2026-12-14T18:21:10.319779+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Q6Kt8mROxg",
+      "dedupe_key": "title:offline multi agent reinforcement learning via sequential score decomposition",
+      "title": "Offline Multi-Agent Reinforcement Learning via Sequential Score Decomposition",
+      "domain": "Agents and Tool Use",
+      "role": "pick",
+      "run_id": "2026-12-14T18:15:06.442504+00:00",
+      "sent_at": "2026-12-14T18:21:10.319784+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "jgebUtw1lA",
+      "dedupe_key": "title:turning drift into constraint robust reasoning alignment in non stationary multi stream environments",
+      "title": "Turning Drift into Constraint: Robust Reasoning Alignment in Non-Stationary Multi-Stream Environments",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-12-14T18:15:06.442504+00:00",
+      "sent_at": "2026-12-14T18:21:10.319788+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1109/iros60139.2025.11246682",
+      "dedupe_key": "doi:10.1109/iros60139.2025.11246682",
+      "title": "VLM See, Robot Do: Human Demo Video to Robot Action Plan via Vision Language Model",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-12-14T18:15:06.442504+00:00",
+      "sent_at": "2026-12-14T18:21:10.319793+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "ORVJCJczoG",
+      "dedupe_key": "title:agentnoisebench benchmarking robustness of tool using llm agents under noisy condition",
+      "title": "AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-12-14T18:15:06.442504+00:00",
+      "sent_at": "2026-12-14T18:21:10.319797+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "5yZAgkjGQ0",
+      "dedupe_key": "title:how far can llm agents reason with tables benchmarking multi turn agentic table question answering in the wild",
+      "title": "How Far Can LLM Agents Reason with Tables? Benchmarking Multi-Turn Agentic Table Question Answering in the Wild",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-12-14T18:15:06.442504+00:00",
+      "sent_at": "2026-12-14T18:21:10.319802+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "UoM3G7nKr0",
+      "dedupe_key": "title:mas prove understanding the process verification of multi agent systems",
+      "title": "MAS-ProVe: Understanding the Process Verification of Multi-Agent Systems",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-12-14T18:15:06.442504+00:00",
+      "sent_at": "2026-12-14T18:21:10.319806+00:00"
     }
   ]
 }
