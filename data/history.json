@@ -2761,6 +2761,86 @@
       "role": "runner-up",
       "run_id": "2026-12-14T18:15:06.442504+00:00",
       "sent_at": "2026-12-14T18:21:10.319806+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1093/bioinformatics/btag919",
+      "dedupe_key": "doi:10.1093/bioinformatics/btag919",
+      "title": "GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "pick",
+      "run_id": "2026-12-15T22:26:27.868808+00:00",
+      "sent_at": "2026-12-15T22:30:00.666389+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "4UY1NHG5Ge",
+      "dedupe_key": "title:tokenization to transfer do genomic foundation models learn good representations",
+      "title": "Tokenization to Transfer: Do Genomic Foundation Models Learn Good Representations?",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "pick",
+      "run_id": "2026-12-15T22:26:27.868808+00:00",
+      "sent_at": "2026-12-15T22:30:00.666442+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.52202/085713-1536",
+      "dedupe_key": "doi:10.52202/085713-1536",
+      "title": "Scaling Unlocks Broader Generation and Deeper Functional Understanding of Proteins",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "pick",
+      "run_id": "2026-12-15T22:26:27.868808+00:00",
+      "sent_at": "2026-12-15T22:30:00.666448+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "yBAqonxCdp",
+      "dedupe_key": "title:perturbdiff functional diffusion for single cell perturbation modeling",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-12-15T22:26:27.868808+00:00",
+      "sent_at": "2026-12-15T22:30:00.666459+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "UJcB3XrffF",
+      "dedupe_key": "title:sp mind an autonomous reasoning agent for spatial proteomics analysis",
+      "title": "SP-Mind: An Autonomous Reasoning Agent for Spatial Proteomics Analysis",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-12-15T22:26:27.868808+00:00",
+      "sent_at": "2026-12-15T22:30:00.666474+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "gRzdGEtn3T",
+      "dedupe_key": "title:protein language model embeddings improve generalization of implicit transfer operators",
+      "title": "Protein Language Model Embeddings Improve Generalization of Implicit Transfer Operators",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-12-15T22:26:27.868808+00:00",
+      "sent_at": "2026-12-15T22:30:00.666484+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "8As2E4z9qt",
+      "dedupe_key": "title:spatia multimodal generation and prediction of spatial cell phenotypes",
+      "title": "SPATIA: Multimodal Generation and Prediction of Spatial Cell Phenotypes",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-12-15T22:26:27.868808+00:00",
+      "sent_at": "2026-12-15T22:30:00.666493+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Vmt2iPfH5z",
+      "dedupe_key": "title:biotoken and biofm biologically informed tokenization enables accurate and efficient genomic foundation models",
+      "title": "BioToken and BioFM \u2013 Biologically-Informed Tokenization Enables Accurate and Efficient Genomic Foundation Models",
+      "domain": "Bioinformatics and Computational Biology",
+      "role": "runner-up",
+      "run_id": "2026-12-15T22:26:27.868808+00:00",
+      "sent_at": "2026-12-15T22:30:00.666515+00:00"
     }
   ]
 }
