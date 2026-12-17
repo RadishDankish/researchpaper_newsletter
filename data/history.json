@@ -2841,6 +2841,86 @@
       "role": "runner-up",
       "run_id": "2026-12-15T22:26:27.868808+00:00",
       "sent_at": "2026-12-15T22:30:00.666515+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "uZWpKAqjEg",
+      "dedupe_key": "title:expanding the chaos neural operator for stochastic partial differential equations",
+      "title": "Expanding the Chaos: Neural Operator for Stochastic (Partial) Differential Equations",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-12-17T09:04:56.869526+00:00",
+      "sent_at": "2026-12-17T09:09:03.909496+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "YJsolh0zg1",
+      "dedupe_key": "title:hermite ngp gradient augmented hash encoding for learning pdes",
+      "title": "Hermite-NGP: Gradient-Augmented Hash Encoding for Learning PDEs",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-12-17T09:04:56.869526+00:00",
+      "sent_at": "2026-12-17T09:09:03.909522+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "PlFJwgaaDK",
+      "dedupe_key": "title:learning normalized energy models for linear inverse problems",
+      "title": "Learning Normalized Energy Models for Linear Inverse Problems",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-12-17T09:04:56.869526+00:00",
+      "sent_at": "2026-12-17T09:09:03.909531+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "AuX7hzqCyy",
+      "dedupe_key": "title:error driven graph augmentation for mesh based pde surrogates",
+      "title": "Error-Driven Graph Augmentation for Mesh-Based PDE Surrogates",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-17T09:04:56.869526+00:00",
+      "sent_at": "2026-12-17T09:09:03.909539+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "gnzNB7GFFo",
+      "dedupe_key": "title:imposing boundary conditions on neural operators via learned function extensions",
+      "title": "Imposing Boundary Conditions on Neural Operators via Learned Function Extensions",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-17T09:04:56.869526+00:00",
+      "sent_at": "2026-12-17T09:09:03.909552+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "yylfMBpQ92",
+      "dedupe_key": "title:di bilps denoising induced bidirectional latent pde solver under sparse observations",
+      "title": "Di-BiLPS: Denoising induced Bidirectional Latent-PDE-Solver under Sparse Observations",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-17T09:04:56.869526+00:00",
+      "sent_at": "2026-12-17T09:09:03.909561+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "4MVVscCjYu",
+      "dedupe_key": "title:understanding dynamics of adam in zero sum games an ode approach",
+      "title": "Understanding Dynamics of Adam in Zero-Sum Games: An ODE Approach",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-17T09:04:56.869526+00:00",
+      "sent_at": "2026-12-17T09:09:03.909569+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "I8QGwNBO4T",
+      "dedupe_key": "title:meshtok efficient multi scale tokenization for scalable pde transformers",
+      "title": "MeshTok: Efficient Multi-Scale Tokenization for Scalable PDE Transformers",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-17T09:04:56.869526+00:00",
+      "sent_at": "2026-12-17T09:09:03.909578+00:00"
     }
   ]
 }
