@@ -2921,6 +2921,86 @@
       "role": "runner-up",
       "run_id": "2026-12-17T09:04:56.869526+00:00",
       "sent_at": "2026-12-17T09:09:03.909578+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "kSUGLBHd0T",
+      "dedupe_key": "title:safety generalization under distribution shift in safe reinforcement learning a diabetes testbed",
+      "title": "Safety Generalization Under Distribution Shift in Safe Reinforcement Learning: A Diabetes Testbed",
+      "domain": "Data-Centric AI",
+      "role": "pick",
+      "run_id": "2026-12-18T09:00:14.299835+00:00",
+      "sent_at": "2026-12-18T09:07:24.789958+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "9W17xHFtdQ",
+      "dedupe_key": "title:intrinsic gradient suppression for label noise prompt tuning in vision language models",
+      "title": "Intrinsic Gradient Suppression for Label-Noise Prompt Tuning in Vision\u2013Language Models",
+      "domain": "Data-Centric AI",
+      "role": "pick",
+      "run_id": "2026-12-18T09:00:14.299835+00:00",
+      "sent_at": "2026-12-18T09:07:24.789996+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "HK0IhFBmoN",
+      "dedupe_key": "title:adaptive token refinement in long tailed large vision language models fine tuning",
+      "title": "Adaptive Token Refinement in Long-Tailed Large Vision-Language Models Fine-Tuning",
+      "domain": "Data-Centric AI",
+      "role": "pick",
+      "run_id": "2026-12-18T09:00:14.299835+00:00",
+      "sent_at": "2026-12-18T09:07:24.790008+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "njBsluG3Nn",
+      "dedupe_key": "title:class grouped normalized momentum and faster hyperparameter exploration to tackle class imbalance in federated learning",
+      "title": "Class-Grouped Normalized Momentum and Faster Hyperparameter Exploration to Tackle Class Imbalance in Federated Learning",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-18T09:00:14.299835+00:00",
+      "sent_at": "2026-12-18T09:07:24.790021+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "TFCjR5gSuX",
+      "dedupe_key": "title:mitigating surgical data imbalance with dual prediction video diffusion model",
+      "title": "Mitigating Surgical Data Imbalance with Dual-Prediction Video Diffusion Model",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-18T09:00:14.299835+00:00",
+      "sent_at": "2026-12-18T09:07:24.790037+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "sEPES6oimF",
+      "dedupe_key": "title:fedrela imbalanced federated learning via re labeling",
+      "title": "FedReLa: Imbalanced Federated Learning via Re-Labeling",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-18T09:00:14.299835+00:00",
+      "sent_at": "2026-12-18T09:07:24.790046+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "UcbCkTkUjD",
+      "dedupe_key": "title:a systematic study of behavioral cloning for scientific data annotation",
+      "title": "A Systematic Study of Behavioral Cloning for Scientific Data Annotation",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-18T09:00:14.299835+00:00",
+      "sent_at": "2026-12-18T09:07:24.790056+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "boeY2syj2r",
+      "dedupe_key": "title:survdiff a diffusion model for generating synthetic data in survival analysis",
+      "title": "SurvDiff: A Diffusion Model for Generating Synthetic Data in Survival Analysis",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-18T09:00:14.299835+00:00",
+      "sent_at": "2026-12-18T09:07:24.790067+00:00"
     }
   ]
 }
