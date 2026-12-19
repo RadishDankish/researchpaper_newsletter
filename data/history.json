@@ -3001,6 +3001,86 @@
       "role": "runner-up",
       "run_id": "2026-12-18T09:00:14.299835+00:00",
       "sent_at": "2026-12-18T09:07:24.790067+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "FCVPVqRLDJ",
+      "dedupe_key": "title:evidential reasoning advances interpretable real world disease screening",
+      "title": "Evidential Reasoning Advances Interpretable Real-World Disease Screening",
+      "domain": "Medical AI and Healthcare",
+      "role": "pick",
+      "run_id": "2026-12-19T08:48:14.993272+00:00",
+      "sent_at": "2026-12-19T08:52:23.277247+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "U4z7qklYvw",
+      "dedupe_key": "title:spr raft parameter efficient regression aware fine tuning for biomedical llm regression",
+      "title": "SPR-RAFT: Parameter-Efficient Regression-Aware Fine-Tuning for Biomedical LLM Regression",
+      "domain": "Medical AI and Healthcare",
+      "role": "pick",
+      "run_id": "2026-12-19T08:48:14.993272+00:00",
+      "sent_at": "2026-12-19T08:52:23.277273+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "qYfNhYenuu",
+      "dedupe_key": "title:supervise less see more training free nuclear instance segmentation with prototype guided prompting",
+      "title": "Supervise Less, See More: Training-free Nuclear Instance Segmentation with Prototype-Guided Prompting",
+      "domain": "Medical AI and Healthcare",
+      "role": "pick",
+      "run_id": "2026-12-19T08:48:14.993272+00:00",
+      "sent_at": "2026-12-19T08:52:23.277312+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "D9g1RjORI7",
+      "dedupe_key": "title:knowing bias doing better mitigating social bias in llms via know bias neuron enhancement",
+      "title": "Knowing Bias, Doing Better: Mitigating Social Bias in LLMs via Know-Bias Neuron Enhancement",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-19T08:48:14.993272+00:00",
+      "sent_at": "2026-12-19T08:52:23.277322+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "UbzajT84Nd",
+      "dedupe_key": "title:domain shift aware conformal prediction for large language models",
+      "title": "Domain-Shift-Aware Conformal Prediction for Large Language Models",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-19T08:48:14.993272+00:00",
+      "sent_at": "2026-12-19T08:52:23.277333+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "gMLVFN9hl8",
+      "dedupe_key": "title:pyhealth 2 0 a comprehensive open source toolkit for accessible and reproducible clinical deep learning",
+      "title": "PyHealth 2.0: A Comprehensive Open-Source Toolkit for Accessible and Reproducible Clinical Deep Learning",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-19T08:48:14.993272+00:00",
+      "sent_at": "2026-12-19T08:52:23.277340+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "meeYr2XiW8",
+      "dedupe_key": "title:bear dissecting embodied abilities in multimodal language models through skill level evaluation and diagnosis",
+      "title": "BEAR: Dissecting Embodied Abilities in Multimodal Language Models through Skill-level Evaluation and Diagnosis",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-19T08:48:14.993272+00:00",
+      "sent_at": "2026-12-19T08:52:23.277347+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "VSn4wLFd2p",
+      "dedupe_key": "title:eeg based multimodal learning via hyperbolic mixture of curvature experts",
+      "title": "EEG-Based Multimodal Learning via Hyperbolic Mixture-of-Curvature Experts",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-19T08:48:14.993272+00:00",
+      "sent_at": "2026-12-19T08:52:23.277353+00:00"
     }
   ]
 }
