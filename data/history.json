@@ -3081,6 +3081,86 @@
       "role": "runner-up",
       "run_id": "2026-12-19T08:48:14.993272+00:00",
       "sent_at": "2026-12-19T08:52:23.277353+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "kXT4PyHm4t",
+      "dedupe_key": "title:very likely means uncertain how llms diverge from humans in linguistic uncertainty quantification",
+      "title": "\u201cvery likely\u201d Means \u201cuncertain\u201d? How LLMs Diverge from Humans in Linguistic Uncertainty Quantification",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-12-20T08:54:33.809760+00:00",
+      "sent_at": "2026-12-20T09:04:05.586723+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "QAQKmIp3SZ",
+      "dedupe_key": "title:buildarena a physics aligned interactive benchmark of llms for engineering construction",
+      "title": "BuildArena: A Physics-Aligned Interactive Benchmark of LLMs for Engineering Construction",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-12-20T08:54:33.809760+00:00",
+      "sent_at": "2026-12-20T09:04:05.586755+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "8EZamwNqld",
+      "dedupe_key": "title:bioprobench a corpus and benchmark for biological protocol reasoning in autonomous science",
+      "title": "BioProBench: A Corpus and Benchmark for Biological Protocol Reasoning in Autonomous Science",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2026-12-20T08:54:33.809760+00:00",
+      "sent_at": "2026-12-20T09:04:05.586763+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "vIZz7LvObC",
+      "dedupe_key": "title:toksuite measuring the impact of tokenizer choice on language model behavior",
+      "title": "TokSuite: Measuring the Impact of Tokenizer Choice on Language Model Behavior",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-20T08:54:33.809760+00:00",
+      "sent_at": "2026-12-20T09:04:05.586771+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "n2C8pTqtvB",
+      "dedupe_key": "title:vocsim a training free benchmark for zero shot content identity in single source audio",
+      "title": "VocSim A Training-free Benchmark for Zero-shot Content Identity in Single-source Audio",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-20T08:54:33.809760+00:00",
+      "sent_at": "2026-12-20T09:04:05.586784+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Ue8aOgz9T9",
+      "dedupe_key": "title:flip2 expanding protein fitness landscape benchmarks for real world machine learning applications",
+      "title": "FLIP2: Expanding Protein Fitness Landscape Benchmarks for Real-World Machine Learning Applications",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-20T08:54:33.809760+00:00",
+      "sent_at": "2026-12-20T09:04:05.586792+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "NKpnzoFqFu",
+      "dedupe_key": "title:vlanext recipes for building strong vla models",
+      "title": "VLANeXt: Recipes for Building Strong VLA Models",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-20T08:54:33.809760+00:00",
+      "sent_at": "2026-12-20T09:04:05.586798+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "1knvdLwxQq",
+      "dedupe_key": "title:when diffusion language models hesitate detecting and correcting visual hallucinations via confidence fluctuation",
+      "title": "When Diffusion Language Models Hesitate: Detecting and Correcting Visual Hallucinations via Confidence Fluctuation",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2026-12-20T08:54:33.809760+00:00",
+      "sent_at": "2026-12-20T09:04:05.586807+00:00"
     }
   ]
 }
