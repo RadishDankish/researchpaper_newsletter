@@ -3161,6 +3161,86 @@
       "role": "runner-up",
       "run_id": "2026-12-20T08:54:33.809760+00:00",
       "sent_at": "2026-12-20T09:04:05.586807+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3805712.3808384",
+      "dedupe_key": "doi:10.1145/3805712.3808384",
+      "title": "Auto-ARGUE: LLM-Based Report Generation Evaluation",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2026-12-21T09:56:08.197023+00:00",
+      "sent_at": "2026-12-21T10:14:08.133673+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "KKA59ai0x6",
+      "dedupe_key": "title:beyond classification accuracy neural medbench and the need for deeper reasoning benchmarks",
+      "title": "Beyond Classification Accuracy: Neural-MedBench and the Need for Deeper Reasoning Benchmarks",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2026-12-21T09:56:08.197023+00:00",
+      "sent_at": "2026-12-21T10:14:08.133722+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "2OcklgJiU0",
+      "dedupe_key": "title:leveraging data to say no memory augmented plug and play selective prediction",
+      "title": "Leveraging Data to Say No: Memory Augmented Plug-and-Play Selective Prediction",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2026-12-21T09:56:08.197023+00:00",
+      "sent_at": "2026-12-21T10:14:08.133734+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "zqcYoxXiN3",
+      "dedupe_key": "title:aegis automated error generation and attribution for multi agent systems",
+      "title": "Aegis: Automated Error Generation and Attribution for Multi-Agent Systems",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-12-21T09:56:08.197023+00:00",
+      "sent_at": "2026-12-21T10:14:08.133746+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "ovSDneawKY",
+      "dedupe_key": "title:filmaster bridging cinematic principles and generative ai for automated film generation",
+      "title": "FilMaster: Bridging Cinematic Principles and Generative AI for Automated Film Generation",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-12-21T09:56:08.197023+00:00",
+      "sent_at": "2026-12-21T10:14:08.133761+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3770855.3818462",
+      "dedupe_key": "doi:10.1145/3770855.3818462",
+      "title": "PinRec: Unified Generative Retrieval Model for Pinterest Recommender Systems",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-12-21T09:56:08.197023+00:00",
+      "sent_at": "2026-12-21T10:14:08.133766+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3805712.3808466",
+      "dedupe_key": "doi:10.1145/3805712.3808466",
+      "title": "SkillForge: Forging Domain-Specific, Self-Evolving Agent Skills in Cloud Technical Support",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-12-21T09:56:08.197023+00:00",
+      "sent_at": "2026-12-21T10:14:08.133770+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3805712.3808610",
+      "dedupe_key": "doi:10.1145/3805712.3808610",
+      "title": "QE-RAG: A Robust Retrieval-Augmented Generation Benchmark for Query Entry Errors",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2026-12-21T09:56:08.197023+00:00",
+      "sent_at": "2026-12-21T10:14:08.133776+00:00"
     }
   ]
 }
