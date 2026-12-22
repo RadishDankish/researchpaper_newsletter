@@ -3241,6 +3241,86 @@
       "role": "runner-up",
       "run_id": "2026-12-21T09:56:08.197023+00:00",
       "sent_at": "2026-12-21T10:14:08.133776+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1109/icra57385.2026.11697552",
+      "dedupe_key": "doi:10.1109/icra57385.2026.11697552",
+      "title": "Scalable Vision-Language-Action Model Pretraining for Robotic Manipulation with Real-Life Human Activity Videos",
+      "domain": "Agents and Tool Use",
+      "role": "pick",
+      "run_id": "2026-12-22T09:43:12.790391+00:00",
+      "sent_at": "2026-12-22T09:48:00.339316+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.18653/v1/2026.acl-short.24",
+      "dedupe_key": "doi:10.18653/v1/2026.acl-short.24",
+      "title": "MARCH: Multi-Agent Radiology Clinical Hierarchy for CT Report Generation",
+      "domain": "Agents and Tool Use",
+      "role": "pick",
+      "run_id": "2026-12-22T09:43:12.790391+00:00",
+      "sent_at": "2026-12-22T09:48:00.339342+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "alXhEw7Ogt",
+      "dedupe_key": "title:rule2drc benchmarking llm agents for drc script synthesis with execution guided test generation",
+      "title": "Rule2DRC: Benchmarking LLM Agents for DRC Script Synthesis with Execution-Guided Test Generation",
+      "domain": "Agents and Tool Use",
+      "role": "pick",
+      "run_id": "2026-12-22T09:43:12.790391+00:00",
+      "sent_at": "2026-12-22T09:48:00.339386+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "mii3Lo7N3W",
+      "dedupe_key": "title:collabbench benchmarking and unleashing collaborative ability of llms with diverse players via proactive engagement",
+      "title": "CollabBench: Benchmarking and Unleashing Collaborative Ability of LLMs with Diverse Players via Proactive Engagement",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-12-22T09:43:12.790391+00:00",
+      "sent_at": "2026-12-22T09:48:00.339406+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "cUXV9vtDXd",
+      "dedupe_key": "title:appworld ul benchmarking diverse agent user interactions for tool use",
+      "title": "AppWorld-UL: Benchmarking Diverse Agent-User Interactions for Tool-Use",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-12-22T09:43:12.790391+00:00",
+      "sent_at": "2026-12-22T09:48:00.339427+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Bb0pQqsiad",
+      "dedupe_key": "title:agentlab benchmarking llm agents against long horizon attacks",
+      "title": "AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-12-22T09:43:12.790391+00:00",
+      "sent_at": "2026-12-22T09:48:00.339439+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "CG3TwM48M8",
+      "dedupe_key": "title:kernelcraft benchmarking for agentic close to metal kernel generation on emerging hardware",
+      "title": "KernelCraft: Benchmarking for Agentic Close-to-Metal Kernel Generation on Emerging Hardware",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-12-22T09:43:12.790391+00:00",
+      "sent_at": "2026-12-22T09:48:00.339452+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "iSuqYRmG4A",
+      "dedupe_key": "title:unsafer in many turns benchmarking and defending multi turn safety risks in tool using agents",
+      "title": "Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents",
+      "domain": "Agents and Tool Use",
+      "role": "runner-up",
+      "run_id": "2026-12-22T09:43:12.790391+00:00",
+      "sent_at": "2026-12-22T09:48:00.339470+00:00"
     }
   ]
 }
