@@ -3321,6 +3321,86 @@
       "role": "runner-up",
       "run_id": "2026-12-22T09:43:12.790391+00:00",
       "sent_at": "2026-12-22T09:48:00.339470+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "ykdc70h1ND",
+      "dedupe_key": "title:lfq logit aware final block quantization for boosting the generation quality of low bit quantized llms",
+      "title": "LFQ: Logit-aware Final-block Quantization for Boosting the Generation Quality of Low-Bit Quantized LLMs",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "pick",
+      "run_id": "2026-12-23T09:24:31.333594+00:00",
+      "sent_at": "2026-12-23T09:30:06.828415+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "4YIY66tpvQ",
+      "dedupe_key": "title:error propagation mechanisms and compensation strategies for quantized diffusion models",
+      "title": "Error Propagation Mechanisms and Compensation Strategies for Quantized Diffusion Models",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "pick",
+      "run_id": "2026-12-23T09:24:31.333594+00:00",
+      "sent_at": "2026-12-23T09:30:06.828441+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "FQLxcBsKIb",
+      "dedupe_key": "title:predicting future utility global combinatorial optimization for task agnostic kv cache eviction",
+      "title": "Predicting Future Utility: Global Combinatorial Optimization for Task-Agnostic KV Cache Eviction",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "pick",
+      "run_id": "2026-12-23T09:24:31.333594+00:00",
+      "sent_at": "2026-12-23T09:30:06.828448+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "x23DAFnbhi",
+      "dedupe_key": "title:cgsvd cascaded granular singular value decomposition for large language model compression",
+      "title": "CGSVD: Cascaded Granular Singular Value Decomposition for Large Language Model Compression",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-23T09:24:31.333594+00:00",
+      "sent_at": "2026-12-23T09:30:06.828456+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "e74RjRkirs",
+      "dedupe_key": "title:q dit4sr exploration of detail preserving diffusion transformer quantization for real world image super resolution",
+      "title": "Q-DiT4SR: Exploration of Detail-Preserving Diffusion Transformer Quantization for Real-World Image Super-Resolution",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-23T09:24:31.333594+00:00",
+      "sent_at": "2026-12-23T09:30:06.828471+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "q5sBPXOuHC",
+      "dedupe_key": "title:on the adversarial robustness of large vision language models under visual token compression",
+      "title": "On the Adversarial Robustness of Large Vision-Language Models under Visual Token Compression",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-23T09:24:31.333594+00:00",
+      "sent_at": "2026-12-23T09:30:06.828478+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "nHbvQF35ch",
+      "dedupe_key": "title:no retraining at edge efficient resource aware mixed precision quantization via federated supernet learning",
+      "title": "No Retraining at Edge: Efficient Resource-Aware Mixed-Precision Quantization via Federated Supernet Learning",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-23T09:24:31.333594+00:00",
+      "sent_at": "2026-12-23T09:30:06.828485+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "tAdsDOkRBw",
+      "dedupe_key": "title:zero sum svd balancing loss sensitivity for low rank llm compression",
+      "title": "Zero Sum SVD: Balancing Loss Sensitivity for Low Rank LLM Compression",
+      "domain": "Efficient Inference and ML Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-23T09:24:31.333594+00:00",
+      "sent_at": "2026-12-23T09:30:06.828494+00:00"
     }
   ]
 }
