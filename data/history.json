@@ -3401,6 +3401,86 @@
       "role": "runner-up",
       "run_id": "2026-12-23T09:24:31.333594+00:00",
       "sent_at": "2026-12-23T09:30:06.828494+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "zD9fjEj4Oz",
+      "dedupe_key": "title:prompt mii meta learning instruction induction for llms",
+      "title": "Prompt-MII: Meta-Learning Instruction Induction for LLMs",
+      "domain": "Multimodal and Document AI",
+      "role": "pick",
+      "run_id": "2026-12-24T09:40:52.743420+00:00",
+      "sent_at": "2026-12-24T09:47:38.279576+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "OAXECnLxuk",
+      "dedupe_key": "title:davinci reinforcing visual structural syntax in mllms for generalized scientific diagram parsing",
+      "title": "DaVinci: Reinforcing Visual-Structural Syntax in MLLMs for Generalized Scientific Diagram Parsing",
+      "domain": "Multimodal and Document AI",
+      "role": "pick",
+      "run_id": "2026-12-24T09:40:52.743420+00:00",
+      "sent_at": "2026-12-24T09:47:38.279608+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "FtdbdoGbk3",
+      "dedupe_key": "title:memento toward an all day proactive assistant for ultra long streaming video",
+      "title": "Memento: Toward an All-Day Proactive Assistant for Ultra-Long Streaming Video",
+      "domain": "Multimodal and Document AI",
+      "role": "pick",
+      "run_id": "2026-12-24T09:40:52.743420+00:00",
+      "sent_at": "2026-12-24T09:47:38.279615+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "hUXzPauNEM",
+      "dedupe_key": "title:viscodex unified multimodal code generation via merging vision and coding models",
+      "title": "VisCodex: Unified Multimodal Code Generation via Merging Vision and Coding Models",
+      "domain": "Multimodal and Document AI",
+      "role": "runner-up",
+      "run_id": "2026-12-24T09:40:52.743420+00:00",
+      "sent_at": "2026-12-24T09:47:38.279622+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "OtLC2JNGZf",
+      "dedupe_key": "title:urbanfeel a comprehensive benchmark for temporal and perceptual understanding of city scenes through human perspective",
+      "title": "UrbanFeel\uff1aA Comprehensive Benchmark for Temporal and Perceptual Understanding of City Scenes through Human Perspective",
+      "domain": "Multimodal and Document AI",
+      "role": "runner-up",
+      "run_id": "2026-12-24T09:40:52.743420+00:00",
+      "sent_at": "2026-12-24T09:47:38.279669+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "4dMlAKBwrA",
+      "dedupe_key": "title:multimodality as supervision self supervised specialization to the test environment via multimodality",
+      "title": "MULTIMODALITY AS SUPERVISION: SELF-SUPERVISED SPECIALIZATION TO THE TEST ENVIRONMENT VIA MULTIMODALITY",
+      "domain": "Multimodal and Document AI",
+      "role": "runner-up",
+      "run_id": "2026-12-24T09:40:52.743420+00:00",
+      "sent_at": "2026-12-24T09:47:38.279676+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "dHWtOTiceO",
+      "dedupe_key": "title:text2arch a dataset for generating scientific architecture diagrams from natural language descriptions",
+      "title": "Text2Arch: A Dataset for Generating Scientific Architecture Diagrams from Natural Language Descriptions",
+      "domain": "Multimodal and Document AI",
+      "role": "runner-up",
+      "run_id": "2026-12-24T09:40:52.743420+00:00",
+      "sent_at": "2026-12-24T09:47:38.279681+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "qaI3cLFsiX",
+      "dedupe_key": "title:fm4npp a scaling foundation model for nuclear and particle physics",
+      "title": "FM4NPP: A Scaling Foundation Model for Nuclear and Particle Physics",
+      "domain": "Multimodal and Document AI",
+      "role": "runner-up",
+      "run_id": "2026-12-24T09:40:52.743420+00:00",
+      "sent_at": "2026-12-24T09:47:38.279688+00:00"
     }
   ]
 }
