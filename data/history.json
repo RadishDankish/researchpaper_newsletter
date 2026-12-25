@@ -3481,6 +3481,86 @@
       "role": "runner-up",
       "run_id": "2026-12-24T09:40:52.743420+00:00",
       "sent_at": "2026-12-24T09:47:38.279688+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "OsZr5T7Cd0",
+      "dedupe_key": "title:parallelbench understanding the trade offs of parallel decoding in diffusion llms",
+      "title": "ParallelBench: Understanding the Trade-offs of Parallel Decoding in Diffusion LLMs",
+      "domain": "Neuroscience and Neural Data",
+      "role": "pick",
+      "run_id": "2026-12-25T09:42:53.962541+00:00",
+      "sent_at": "2026-12-25T09:46:57.444701+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "5M1YOW3bRq",
+      "dedupe_key": "title:a foundation model with multi variate parallel attention to generate neuronal activity",
+      "title": "A foundation model with multi-variate parallel attention to generate neuronal activity",
+      "domain": "Neuroscience and Neural Data",
+      "role": "pick",
+      "run_id": "2026-12-25T09:42:53.962541+00:00",
+      "sent_at": "2026-12-25T09:46:57.444729+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "AaZVrbElhC",
+      "dedupe_key": "title:care bn precise moving statistics for stabilizing spiking neural networks in reinforcement learning",
+      "title": "CaRe-BN: Precise Moving Statistics for Stabilizing Spiking Neural Networks in Reinforcement Learning",
+      "domain": "Neuroscience and Neural Data",
+      "role": "pick",
+      "run_id": "2026-12-25T09:42:53.962541+00:00",
+      "sent_at": "2026-12-25T09:46:57.444737+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.52202/085713-0760",
+      "dedupe_key": "doi:10.52202/085713-0760",
+      "title": "REVE: A Foundation Model for EEG - Adapting to Any Setup with Large-Scale Pretraining on 25,000 Subjects",
+      "domain": "Neuroscience and Neural Data",
+      "role": "runner-up",
+      "run_id": "2026-12-25T09:42:53.962541+00:00",
+      "sent_at": "2026-12-25T09:46:57.444742+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "DjOmnwX4wJ",
+      "dedupe_key": "title:scaling up speeding up a benchmark of speculative decoding for efficient llm test time scaling",
+      "title": "Scaling Up, Speeding Up: A Benchmark of Speculative Decoding for Efficient LLM Test-Time Scaling",
+      "domain": "Neuroscience and Neural Data",
+      "role": "runner-up",
+      "run_id": "2026-12-25T09:42:53.962541+00:00",
+      "sent_at": "2026-12-25T09:46:57.444754+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "qDLVgr8ESB",
+      "dedupe_key": "title:cannistraci hebb training on ultra sparse spiking neural networks",
+      "title": "Cannistraci-Hebb Training on Ultra-Sparse Spiking Neural Networks",
+      "domain": "Neuroscience and Neural Data",
+      "role": "runner-up",
+      "run_id": "2026-12-25T09:42:53.962541+00:00",
+      "sent_at": "2026-12-25T09:46:57.444759+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "3EcT46wsdc",
+      "dedupe_key": "title:efficiently training time to first spike spiking neural networks from scratch",
+      "title": "Efficiently Training Time-to-First-Spike Spiking Neural Networks from Scratch",
+      "domain": "Neuroscience and Neural Data",
+      "role": "runner-up",
+      "run_id": "2026-12-25T09:42:53.962541+00:00",
+      "sent_at": "2026-12-25T09:46:57.444765+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "9jcB40wjk3",
+      "dedupe_key": "title:safa snn sparsity aware on device few shot class incremental learning with fast adaptive structure of spiking neural network",
+      "title": "SAFA-SNN: Sparsity-Aware On-Device Few-Shot Class-Incremental Learning with Fast-Adaptive Structure of Spiking Neural Network",
+      "domain": "Neuroscience and Neural Data",
+      "role": "runner-up",
+      "run_id": "2026-12-25T09:42:53.962541+00:00",
+      "sent_at": "2026-12-25T09:46:57.444774+00:00"
     }
   ]
 }
