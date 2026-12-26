@@ -3561,6 +3561,86 @@
       "role": "runner-up",
       "run_id": "2026-12-25T09:42:53.962541+00:00",
       "sent_at": "2026-12-25T09:46:57.444774+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "auG2Cr76ed",
+      "dedupe_key": "title:rethinking multimodal time series forecasting evaluation",
+      "title": "Rethinking Multimodal Time-Series Forecasting Evaluation",
+      "domain": "Time Series and Forecasting",
+      "role": "pick",
+      "run_id": "2026-12-26T09:16:23.800670+00:00",
+      "sent_at": "2026-12-26T09:29:44.669423+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "S51EtVGlui",
+      "dedupe_key": "title:noise robust density estimation for tabular data anomaly detection",
+      "title": "Noise-Robust Density Estimation for Tabular Data Anomaly Detection",
+      "domain": "Time Series and Forecasting",
+      "role": "pick",
+      "run_id": "2026-12-26T09:16:23.800670+00:00",
+      "sent_at": "2026-12-26T09:29:44.669454+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "nifIPKmOyY",
+      "dedupe_key": "title:telecomts a multi modal observability dataset for time series and language analysis",
+      "title": "TelecomTS: A Multi-Modal Observability Dataset for Time Series and Language Analysis",
+      "domain": "Time Series and Forecasting",
+      "role": "pick",
+      "run_id": "2026-12-26T09:16:23.800670+00:00",
+      "sent_at": "2026-12-26T09:29:44.669461+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "kiC03dyH9P",
+      "dedupe_key": "title:stable asynchrony variance controlled off policy rl for llms",
+      "title": "Stable Asynchrony: Variance-Controlled Off-Policy RL for LLMs",
+      "domain": "Time Series and Forecasting",
+      "role": "runner-up",
+      "run_id": "2026-12-26T09:16:23.800670+00:00",
+      "sent_at": "2026-12-26T09:29:44.669468+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3711896.3736565",
+      "dedupe_key": "doi:10.1145/3711896.3736565",
+      "title": "Advances in Time-Series Anomaly Detection: Algorithms, Benchmarks, and Evaluation Measures",
+      "domain": "Time Series and Forecasting",
+      "role": "runner-up",
+      "run_id": "2026-12-26T09:16:23.800670+00:00",
+      "sent_at": "2026-12-26T09:29:44.669478+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3770855.3817519",
+      "dedupe_key": "doi:10.1145/3770855.3817519",
+      "title": "Causality for Tabular Data Synthesis: A High-Order Structure Causal Benchmark Framework",
+      "domain": "Time Series and Forecasting",
+      "role": "runner-up",
+      "run_id": "2026-12-26T09:16:23.800670+00:00",
+      "sent_at": "2026-12-26T09:29:44.669482+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3770855.3817455",
+      "dedupe_key": "doi:10.1145/3770855.3817455",
+      "title": "MultiTab: A Comprehensive Benchmark Suite for Multi-Dimensional Evaluation in Tabular Domains",
+      "domain": "Time Series and Forecasting",
+      "role": "runner-up",
+      "run_id": "2026-12-26T09:16:23.800670+00:00",
+      "sent_at": "2026-12-26T09:29:44.669485+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3770855.3817462",
+      "dedupe_key": "doi:10.1145/3770855.3817462",
+      "title": "Benchmarking Table Extraction from Heterogeneous Scientific PDF Documents",
+      "domain": "Time Series and Forecasting",
+      "role": "runner-up",
+      "run_id": "2026-12-26T09:16:23.800670+00:00",
+      "sent_at": "2026-12-26T09:29:44.669490+00:00"
     }
   ]
 }
