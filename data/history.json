@@ -3641,6 +3641,86 @@
       "role": "runner-up",
       "run_id": "2026-12-26T09:16:23.800670+00:00",
       "sent_at": "2026-12-26T09:29:44.669490+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "qgk2F6jxH4",
+      "dedupe_key": "title:sair enabling deep learning for protein ligand interactions with a synthetic structural dataset",
+      "title": "SAIR: Enabling Deep Learning for Protein-Ligand Interactions with a Synthetic Structural Dataset",
+      "domain": "Drug Discovery and Molecular ML",
+      "role": "pick",
+      "run_id": "2026-12-27T09:40:57.794570+00:00",
+      "sent_at": "2026-12-27T09:47:05.271528+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "PS1YS8Wv4t",
+      "dedupe_key": "title:learning from the electronic structure of molecules across the periodic table",
+      "title": "Learning from the Electronic Structure of Molecules across the Periodic Table",
+      "domain": "Drug Discovery and Molecular ML",
+      "role": "pick",
+      "run_id": "2026-12-27T09:40:57.794570+00:00",
+      "sent_at": "2026-12-27T09:47:05.271554+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "ABhGgV7pov",
+      "dedupe_key": "title:when single answer is not enough rethinking single step retrosynthesis benchmarks for llms",
+      "title": "When Single Answer Is Not Enough: Rethinking Single-Step Retrosynthesis Benchmarks for LLMs",
+      "domain": "Drug Discovery and Molecular ML",
+      "role": "pick",
+      "run_id": "2026-12-27T09:40:57.794570+00:00",
+      "sent_at": "2026-12-27T09:47:05.271562+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "CrXcfMLR9q",
+      "dedupe_key": "title:triangle multiplication is all you need for biomolecular structure representations",
+      "title": "Triangle Multiplication is All You Need for Biomolecular Structure Representations",
+      "domain": "Drug Discovery and Molecular ML",
+      "role": "runner-up",
+      "run_id": "2026-12-27T09:40:57.794570+00:00",
+      "sent_at": "2026-12-27T09:47:05.271569+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "xlevHY3oJO",
+      "dedupe_key": "title:terrabind fast and accurate binding affinity prediction through coarse structural representations",
+      "title": "TerraBind: Fast and Accurate Binding Affinity Prediction through Coarse Structural Representations",
+      "domain": "Drug Discovery and Molecular ML",
+      "role": "runner-up",
+      "run_id": "2026-12-27T09:40:57.794570+00:00",
+      "sent_at": "2026-12-27T09:47:05.271580+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1021/acs.jcim.5c02106",
+      "dedupe_key": "doi:10.1021/acs.jcim.5c02106",
+      "title": "A Computational Community Blind Challenge on Pan-Coronavirus Drug Discovery Data",
+      "domain": "Drug Discovery and Molecular ML",
+      "role": "runner-up",
+      "run_id": "2026-12-27T09:40:57.794570+00:00",
+      "sent_at": "2026-12-27T09:47:05.271583+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1021/acs.jcim.5c02630",
+      "dedupe_key": "doi:10.1021/acs.jcim.5c02630",
+      "title": "Assessing Boltz-2 Performance for the Binding Classification of Docking Hits",
+      "domain": "Drug Discovery and Molecular ML",
+      "role": "runner-up",
+      "run_id": "2026-12-27T09:40:57.794570+00:00",
+      "sent_at": "2026-12-27T09:47:05.271587+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1021/acs.jcim.5c01609",
+      "dedupe_key": "doi:10.1021/acs.jcim.5c01609",
+      "title": "Practically Significant Method Comparison Protocols for Machine Learning in Small Molecule Drug Discovery",
+      "domain": "Drug Discovery and Molecular ML",
+      "role": "runner-up",
+      "run_id": "2026-12-27T09:40:57.794570+00:00",
+      "sent_at": "2026-12-27T09:47:05.271591+00:00"
     }
   ]
 }
