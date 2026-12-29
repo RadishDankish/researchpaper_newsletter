@@ -3801,6 +3801,86 @@
       "role": "runner-up",
       "run_id": "2026-12-28T10:40:07.695008+00:00",
       "sent_at": "2026-12-28T10:47:25.026166+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "DdUriffJhf",
+      "dedupe_key": "title:generative inverse design with abstention via diagonal flow matching",
+      "title": "Generative Inverse Design with Abstention via Diagonal Flow Matching",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-12-29T10:17:06.425168+00:00",
+      "sent_at": "2026-12-29T10:25:30.099046+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "TYswUgruqt",
+      "dedupe_key": "title:from basis to basis gaussian particle representation for interpretable pde operators",
+      "title": "From Basis to Basis: Gaussian Particle Representation for Interpretable PDE Operators",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-12-29T10:17:06.425168+00:00",
+      "sent_at": "2026-12-29T10:25:30.099076+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "h5vFCxA37Y",
+      "dedupe_key": "title:pgd no a neural operator with precomputed geometry decomposition for 3d million scale physics simulations",
+      "title": "PGD-NO: A Neural Operator with Precomputed Geometry Decomposition for 3D Million-Scale Physics Simulations",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "pick",
+      "run_id": "2026-12-29T10:17:06.425168+00:00",
+      "sent_at": "2026-12-29T10:25:30.099089+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "nG9bsQq2N6",
+      "dedupe_key": "title:interpretable neural odes for gene regulatory network discovery under perturbations",
+      "title": "Interpretable Neural ODEs for Gene Regulatory Network Discovery under Perturbations",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-29T10:17:06.425168+00:00",
+      "sent_at": "2026-12-29T10:25:30.099099+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "uvB4kU3jTd",
+      "dedupe_key": "title:heavy tailed physics informed neural networks",
+      "title": "Heavy-tailed Physics-Informed Neural Networks",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-29T10:17:06.425168+00:00",
+      "sent_at": "2026-12-29T10:25:30.099113+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "JuaulCZ7gE",
+      "dedupe_key": "title:continuous time piecewise linear recurrent neural networks",
+      "title": "Continuous-Time Piecewise-Linear Recurrent Neural Networks",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-29T10:17:06.425168+00:00",
+      "sent_at": "2026-12-29T10:25:30.099120+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "cNplXlpf7r",
+      "dedupe_key": "title:large scale molecular dynamics simulation direct interatomic modeling with dilated message passing",
+      "title": "Large-Scale Molecular Dynamics Simulation: Direct Interatomic Modeling with Dilated Message Passing",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-29T10:17:06.425168+00:00",
+      "sent_at": "2026-12-29T10:25:30.099129+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "D0XaQx5WBn",
+      "dedupe_key": "title:x eviprobe post hoc parameter free evidential uncertainty quantification for frozen graph neural networks",
+      "title": "X-EviProbe: Post-hoc Parameter-Free Evidential Uncertainty Quantification for Frozen Graph Neural Networks",
+      "domain": "Scientific ML and Dynamical Systems",
+      "role": "runner-up",
+      "run_id": "2026-12-29T10:17:06.425168+00:00",
+      "sent_at": "2026-12-29T10:25:30.099140+00:00"
     }
   ]
 }
