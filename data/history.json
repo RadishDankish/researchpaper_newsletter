@@ -3881,6 +3881,86 @@
       "role": "runner-up",
       "run_id": "2026-12-29T10:17:06.425168+00:00",
       "sent_at": "2026-12-29T10:25:30.099140+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "i2SGjD0kIj",
+      "dedupe_key": "title:active learning with low rank structure for data selection",
+      "title": "Active Learning with Low-Rank Structure for Data Selection",
+      "domain": "Data-Centric AI",
+      "role": "pick",
+      "run_id": "2026-12-30T10:08:39.113959+00:00",
+      "sent_at": "2026-12-30T10:14:12.646716+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "5ntMrdtnTu",
+      "dedupe_key": "title:asymptotic theory of iterated empirical risk minimization with applications to active learning",
+      "title": "Asymptotic Theory of Iterated Empirical Risk Minimization, with Applications to Active Learning",
+      "domain": "Data-Centric AI",
+      "role": "pick",
+      "run_id": "2026-12-30T10:08:39.113959+00:00",
+      "sent_at": "2026-12-30T10:14:12.646741+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "PtpuJFad8G",
+      "dedupe_key": "title:hial towards semantics aware hypergraph active learning via dual perspective information maximization",
+      "title": "HIAL: Towards Semantics-Aware Hypergraph Active Learning via Dual-Perspective Information Maximization",
+      "domain": "Data-Centric AI",
+      "role": "pick",
+      "run_id": "2026-12-30T10:08:39.113959+00:00",
+      "sent_at": "2026-12-30T10:14:12.646748+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "vgZ66lux3q",
+      "dedupe_key": "title:active learning with foundation model priors efficient learning under class imbalance",
+      "title": "Active Learning with Foundation Model Priors: Efficient Learning under Class Imbalance",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-30T10:08:39.113959+00:00",
+      "sent_at": "2026-12-30T10:14:12.646755+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "O57TtEyCrW",
+      "dedupe_key": "title:prediction powered risk monitoring of deployed models for detecting harmful distribution shifts",
+      "title": "Prediction-Powered Risk Monitoring of Deployed Models for Detecting Harmful Distribution Shifts",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-30T10:08:39.113959+00:00",
+      "sent_at": "2026-12-30T10:14:12.646765+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "RzgNmKi5Hw",
+      "dedupe_key": "title:on the difficulty of learning a meta network for training data selection",
+      "title": "On the Difficulty of Learning a Meta-network for Training Data Selection",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-30T10:08:39.113959+00:00",
+      "sent_at": "2026-12-30T10:14:12.646771+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "EX97eHYHIT",
+      "dedupe_key": "title:evaluating sample utility for efficient data selection by mimicking model weights",
+      "title": "Evaluating Sample Utility for Efficient Data Selection by Mimicking Model Weights",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-30T10:08:39.113959+00:00",
+      "sent_at": "2026-12-30T10:14:12.646777+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "rR97qOfb7W",
+      "dedupe_key": "title:identifying and correcting label noise for robust gnns via influence contradiction",
+      "title": "Identifying and Correcting Label Noise for Robust GNNs via Influence Contradiction",
+      "domain": "Data-Centric AI",
+      "role": "runner-up",
+      "run_id": "2026-12-30T10:08:39.113959+00:00",
+      "sent_at": "2026-12-30T10:14:12.646784+00:00"
     }
   ]
 }
