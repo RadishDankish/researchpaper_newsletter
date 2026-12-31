@@ -3961,6 +3961,86 @@
       "role": "runner-up",
       "run_id": "2026-12-30T10:08:39.113959+00:00",
       "sent_at": "2026-12-30T10:14:12.646784+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1109/tmi.2026.3733343",
+      "dedupe_key": "doi:10.1109/tmi.2026.3733343",
+      "title": "The MAMA-MIA Challenge: Advancing Generalizability and Fairness in Breast MRI Tumor Segmentation and Treatment Response Prediction",
+      "domain": "Medical AI and Healthcare",
+      "role": "pick",
+      "run_id": "2026-12-31T09:59:40.508826+00:00",
+      "sent_at": "2026-12-31T10:03:32.418585+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Ep6EcExLIY",
+      "dedupe_key": "title:reinforcement learning for tool calling agents in fast healthcare interoperability resources fhir",
+      "title": "Reinforcement Learning for Tool-Calling Agents in Fast Healthcare Interoperability Resources (FHIR)",
+      "domain": "Medical AI and Healthcare",
+      "role": "pick",
+      "run_id": "2026-12-31T09:59:40.508826+00:00",
+      "sent_at": "2026-12-31T10:03:32.418629+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "MKNimf9bIx",
+      "dedupe_key": "title:advantage collapse in group relative policy optimization diagnosis and mitigation",
+      "title": "Advantage Collapse in Group Relative Policy Optimization: Diagnosis and Mitigation",
+      "domain": "Medical AI and Healthcare",
+      "role": "pick",
+      "run_id": "2026-12-31T09:59:40.508826+00:00",
+      "sent_at": "2026-12-31T10:03:32.418638+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "T5u3haVBgi",
+      "dedupe_key": "title:fact fuzzy alignment with comorbidity topology for reliable multi label medical image diagnosis",
+      "title": "FACT: Fuzzy Alignment with Comorbidity Topology for Reliable Multi-Label Medical Image Diagnosis",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-31T09:59:40.508826+00:00",
+      "sent_at": "2026-12-31T10:03:32.418646+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "Kw1Z8gOTvk",
+      "dedupe_key": "title:mind the state towards unified context aware eeg to fmri synthesis",
+      "title": "Mind the State: Towards Unified, Context-Aware EEG-to-fMRI Synthesis",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-31T09:59:40.508826+00:00",
+      "sent_at": "2026-12-31T10:03:32.418656+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "15Gs65kvHS",
+      "dedupe_key": "title:clintutor r1 advancing scalable and robust one to many alignment in clinical socratic education",
+      "title": "ClinTutor-R1: Advancing Scalable and Robust One-to-Many Alignment in Clinical Socratic Education",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-31T09:59:40.508826+00:00",
+      "sent_at": "2026-12-31T10:03:32.418664+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "czRY4Qj153",
+      "dedupe_key": "title:spherical procrustes alignment for reliable medical audio diagnosis",
+      "title": "Spherical Procrustes Alignment for Reliable Medical Audio Diagnosis",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-31T09:59:40.508826+00:00",
+      "sent_at": "2026-12-31T10:03:32.418670+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "xbAWn0w9kq",
+      "dedupe_key": "title:diyhealth suite dataset model and benchmark for health management at home",
+      "title": "DIYHealth Suite: Dataset, Model, and Benchmark for Health Management at Home",
+      "domain": "Medical AI and Healthcare",
+      "role": "runner-up",
+      "run_id": "2026-12-31T09:59:40.508826+00:00",
+      "sent_at": "2026-12-31T10:03:32.418677+00:00"
     }
   ]
 }
