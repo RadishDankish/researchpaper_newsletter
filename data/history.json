@@ -4041,6 +4041,86 @@
       "role": "runner-up",
       "run_id": "2026-12-31T09:59:40.508826+00:00",
       "sent_at": "2026-12-31T10:03:32.418677+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "3dLPVNhFZh",
+      "dedupe_key": "title:native active perception as reasoning for omni modal understanding",
+      "title": "Native Active Perception as Reasoning for Omni-Modal Understanding",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2027-01-01T10:30:18.349934+00:00",
+      "sent_at": "2027-01-01T10:34:41.632248+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "UGAP2F6FfV",
+      "dedupe_key": "title:holi spatial evolving video streams into holistic 3d spatial intelligence",
+      "title": "Holi-Spatial: Evolving Video Streams into Holistic 3D Spatial Intelligence",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2027-01-01T10:30:18.349934+00:00",
+      "sent_at": "2027-01-01T10:34:41.632273+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "S4eayPxW4M",
+      "dedupe_key": "title:learning more from less unlocking internal representations for benchmark compression",
+      "title": "Learning More from Less: Unlocking Internal Representations for Benchmark Compression",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "pick",
+      "run_id": "2027-01-01T10:30:18.349934+00:00",
+      "sent_at": "2027-01-01T10:34:41.632279+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "47NnSXz3im",
+      "dedupe_key": "title:longcot benchmarking long horizon chain of thought reasoning",
+      "title": "LongCoT: Benchmarking Long-Horizon Chain-of-Thought Reasoning",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2027-01-01T10:30:18.349934+00:00",
+      "sent_at": "2027-01-01T10:34:41.632285+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "0gi5YPCYnN",
+      "dedupe_key": "title:infrarl a benchmark for constrained resource allocation in large scale infrastructure asset management",
+      "title": "InfraRL: A Benchmark for Constrained Resource Allocation in Large-Scale Infrastructure Asset Management",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2027-01-01T10:30:18.349934+00:00",
+      "sent_at": "2027-01-01T10:34:41.632297+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "b2HyJdIZ1F",
+      "dedupe_key": "title:on stable long form generation benchmarking and mitigating length volatility",
+      "title": "On Stable Long-Form Generation: Benchmarking and Mitigating Length Volatility",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2027-01-01T10:30:18.349934+00:00",
+      "sent_at": "2027-01-01T10:34:41.632302+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "8m30ogkPk2",
+      "dedupe_key": "title:robomme benchmarking and understanding memory for robotic generalist policies",
+      "title": "RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2027-01-01T10:30:18.349934+00:00",
+      "sent_at": "2027-01-01T10:34:41.632306+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "THqrfMr0r1",
+      "dedupe_key": "title:expanding the ai evaluation toolbox with statistical models",
+      "title": "Expanding the AI Evaluation Toolbox with Statistical Models",
+      "domain": "LLM Evaluation and Reliability",
+      "role": "runner-up",
+      "run_id": "2027-01-01T10:30:18.349934+00:00",
+      "sent_at": "2027-01-01T10:34:41.632312+00:00"
     }
   ]
 }
