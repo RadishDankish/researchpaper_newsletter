@@ -4121,6 +4121,86 @@
       "role": "runner-up",
       "run_id": "2027-01-01T10:30:18.349934+00:00",
       "sent_at": "2027-01-01T10:34:41.632312+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.18653/2026.emnlp-main.42",
+      "dedupe_key": "doi:10.18653/2026.emnlp-main.42",
+      "title": "OpenResearcher: A Fully Open Pipeline for Long-Horizon Deep Research Trajectory Synthesis",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2027-01-02T09:46:50.802377+00:00",
+      "sent_at": "2027-01-02T09:51:09.283147+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3872961",
+      "dedupe_key": "doi:10.1145/3872961",
+      "title": "Benchmarking Information Retrieval Models on Complex Retrieval Tasks",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2027-01-02T09:46:50.802377+00:00",
+      "sent_at": "2027-01-02T09:51:09.283172+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3774905.3796483",
+      "dedupe_key": "doi:10.1145/3774905.3796483",
+      "title": "RAMA: Retrieval-Augmented Multi-Agent Framework for Misinformation Detection in Multimodal Fact-Checking",
+      "domain": "RAG and Retrieval",
+      "role": "pick",
+      "run_id": "2027-01-02T09:46:50.802377+00:00",
+      "sent_at": "2027-01-02T09:51:09.283175+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3770855.3818888",
+      "dedupe_key": "doi:10.1145/3770855.3818888",
+      "title": "MatSciBench: Benchmarking the Reasoning Ability of Large Language Models in Materials Science",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2027-01-02T09:46:50.802377+00:00",
+      "sent_at": "2027-01-02T09:51:09.283179+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1145/3770855.3818844",
+      "dedupe_key": "doi:10.1145/3770855.3818844",
+      "title": "CoRank: LLM-Based Compact Reranking with Document Features for Scientific Retrieval",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2027-01-02T09:46:50.802377+00:00",
+      "sent_at": "2027-01-02T09:51:09.283187+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.1609/aaai.v40i19.38619",
+      "dedupe_key": "doi:10.1609/aaai.v40i19.38619",
+      "title": "ArchRAG: Attributed Community-based Hierarchical Retrieval-Augmented Generation",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2027-01-02T09:46:50.802377+00:00",
+      "sent_at": "2027-01-02T09:51:09.283191+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.18653/v1/2026.acl-long.226",
+      "dedupe_key": "doi:10.18653/v1/2026.acl-long.226",
+      "title": "Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2027-01-02T09:46:50.802377+00:00",
+      "sent_at": "2027-01-02T09:51:09.283194+00:00"
+    },
+    {
+      "email": "danishansari27032005@gmail.com",
+      "paper_id": "10.18653/v1/2026.acl-long.114",
+      "dedupe_key": "doi:10.18653/v1/2026.acl-long.114",
+      "title": "MMSearch-R1: Incentivizing LMMs to Search",
+      "domain": "RAG and Retrieval",
+      "role": "runner-up",
+      "run_id": "2027-01-02T09:46:50.802377+00:00",
+      "sent_at": "2027-01-02T09:51:09.283198+00:00"
     }
   ]
 }
